@@ -1112,6 +1112,8 @@
     ids.forEach(function (id) { if (closet.indexOf(id) === -1) { closet.push(id); added++; } });
     if (added) {
       writeCloset(closet);
+      updateCloset();
+      if (state.closet) renderGrid();
       setTimeout(function () { toast("공유된 옷장에서 " + added + "벌을 담았습니다"); }, 600);
     }
   }
