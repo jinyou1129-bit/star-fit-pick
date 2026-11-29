@@ -114,7 +114,8 @@ def main():
             '      <a class="look-strip-more" href="posts.html">착장 포스팅 78편에서 더 보기 →</a>\n\n'
         )
         s = s[:m.start()] + new + s[m.end():]
-        f.write_text(s, encoding="utf-8")
+        if not DRY:
+            f.write_text(s, encoding="utf-8")
         patched += 1
 
     # 캐시 버전 bump (전 HTML)
