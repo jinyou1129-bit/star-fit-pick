@@ -6352,4 +6352,305 @@ window.SFP_LOOKS = [
     "ootd": [{"role": "셔츠", "brand": "비터셀즈", "name": "오버사이즈드 에센셜 셔츠-아이보리", "sku": "B257SH01IV", "price": 59000, "salePrice": 54280, "colors": "아이보리", "note": "풀어 걸치는 오버사이즈 셔츠. 이 룩의 중심.", "officialUrl": "https://www.musinsa.com/products/5354751", query: "비터셀즈 오버사이즈드 에센셜 셔츠 아이보리"}, {"role": "원피스", "brand": "미치코런던 코시노", "name": "레이어드 벌룬 미니 드레스 아이보리", "sku": "6436720", "price": 89000, "salePrice": 49840, "colors": "아이보리", "note": "크림 새틴, 스퀘어 넥. 셔츠 안에서 허리선을 만듦.", "officialUrl": "https://www.musinsa.com/products/6436720", query: "미치코런던 코시노 레이어드 벌룬 미니 드레스 아이보리"}, {"role": "가방", "brand": "틸아이다이", "name": "Adeline classic backpack_Camel", "sku": "3138687", "price": 305000, "salePrice": 244000, "colors": "카멜", "note": "방송에서 확인된 실제 카멜 가죽 백팩.", "officialUrl": "https://www.musinsa.com/products/3138687", query: "틸아이다이 애들린 클래식 백팩 카멜"}, {"role": "신발", "brand": "무신사 스탠다드 우먼", "name": "우먼즈 로우 프로파일 스니커즈 [아이보리]", "sku": "7146984", "price": 89900, "salePrice": 44890, "colors": "아이보리", "note": "아이보리 로우 스니커즈. 걸어 들어오는 장면과 맞는 톤.", "officialUrl": "https://www.musinsa.com/products/7146984", query: "무신사 스탠다드 우먼 로우 프로파일 스니커즈 아이보리"}, {"role": "목걸이", "brand": "퍼스텐", "name": "주상절리 펜던트 실버 목걸이", "sku": "2820196", "price": 89000, "salePrice": 62300, "colors": "실버", "note": "스퀘어 넥 안쪽에 작은 은빛 한 점.", "officialUrl": "https://www.musinsa.com/products/2820196", query: "퍼스텐 주상절리 펜던트 실버 목걸이"}],
     "palette": ["#f3ece0", "#e6d6bd", "#a9784f"]
   }
+,
+{
+  "id": "momo-leather-belt-jacket",
+  "celeb": "모모",
+  "group": "TWICE",
+  "type": "airport",
+  "show": "공항",
+  "line": "match",
+  "scene": "2026.11.28 오후 김포국제공항 국제선 출국 (대만 가오슝 · TWICE 미사모 일정)",
+  "category": "outer",
+  "mood": [
+    "street",
+    "minimal"
+  ],
+  "headline": "블랙 레더 벨티드 자켓 + 버클 니하이 부츠",
+  "image": "assets/looks/momo-leather-belt-jacket.webp?v=2026112901",
+  "imageJpg": "assets/looks/momo-leather-belt-jacket.jpg?v=2026112901",
+  "model": "윤세라",
+  "modelId": "yun-sera",
+  "photo": {
+    "label": "뉴스엔 포토엔HD",
+    "kind": "photo",
+    "what": "2026.11.28 김포국제공항 국제선 출국 현장 촬영",
+    "url": "https://www.newsen.com/news_view.php?uid=202611281109583510"
+  },
+  "imageAlt": "스타핏픽 전속 AI 모델 윤세라가 블랙 레더 벨티드 자켓에 검정 타이츠, 버클 두 줄이 달린 블랙 니하이 부츠, 갈색 퍼 호보백을 들고 공항 앞을 걷는 연출 컷",
+  "mediaType": "공항·출국",
+  "program": "김포국제공항",
+  "item": {
+    "brand": "모아",
+    "brandEn": "MOAA",
+    "name": "Belted Snap Faux Leather Jacket (BLACK)",
+    "sku": "26fwl011",
+    "price": 169000,
+    "salePrice": 155350,
+    "saleNote": "무신사 35% 할인가 · 2026-11-29 확인",
+    "material": "폴리우레탄 100% (합성가죽) · 안감 혼용률은 판매 페이지 별도 표기",
+    "colors": "블랙, 다크브라운",
+    "sizes": "판매 페이지 표기 (구매처 확인)",
+    "maker": "인피니트 플로우 / 한국",
+    "season": "ALL",
+    "fit": "어깨가 살짝 떨어지는 루즈한 실루엣, 허리에서 끈으로 한 번 묶는 벨티드 타입. 넓게 벌어진 카라와 앞면 스냅 여밈, 밑단은 골반을 덮는 기장",
+    "cons": "합성가죽이라 진짜 가죽 특유의 결이 없고, 허리끈을 묶으면 앞섶이 겹쳐 배 쪽에 천이 두 겹으로 두꺼워집니다",
+    "officialUrl": "https://www.musinsa.com/products/7544348"
+  },
+  "story": "11월 28일 오후 김포국제공항 국제선. 대만 가오슝 일정으로 미나·사나와 함께 출국한 트와이스 모모는 검정 가죽 자켓 하나로 사진을 정리했습니다. 안은 검정, 다리도 검정, 발끝까지 검정. 그런데도 무겁게 읽히지 않는 이유는 색이 아니라 표면이 셋으로 나뉘어 있기 때문입니다. 가죽은 빛을 받아 번들거리고, 타이츠는 무광으로 빨려 들어가고, 부츠는 다시 각이 잡혀 서 있습니다.",
+  "point": "모모의 자켓은 검정이지만 평평하지 않습니다. 카라를 크게 세우고 앞섶을 스냅으로 여민 뒤 허리에 끈을 한 번 묶었습니다. 묶는 순간 어깨는 그대로 두고 허리만 조여지기 때문에, 같은 자켓이 원피스처럼 읽힙니다. 소매는 손등을 덮을 만큼 길게 떨어지고, 그 끝에서 레오파",
+  "verified": "뉴스엔 포토엔HD 2026.11.28 11:10 보도(지수진 기자)로 트와이스 미나·사나·모모가 11월 28일 오후 김포국제공항 국제선을 통해 대만 가오슝으로 출국했음을 확인했습니다. 같은 기사 사진에서 모모가 광택 있는 블랙 레더 자켓(넓은 카라·스냅 여밈·허리끈)에 검정 타이츠, 버클 두 줄이 달린 블랙 니하이 부츠, 짙은 갈색 퍼 소재 호보백을 착용한 구성을 확인했습니다. 자켓 브랜드와 안감의 레오파드 패턴, 부츠 브랜드는 보도에서 확정되지 않아 같은 색·같은 실루엣의 실제 판매 제품으로 구성했고, 상품명·품번·가격은 2026-11-29 무신사 판매 페이지에서 확인했습니다.",
+  "sources": [
+    {
+      "label": "뉴스엔 포토엔HD — 모모 착장",
+      "url": "https://www.newsen.com/news_view.php?uid=202611281109583510"
+    },
+    {
+      "label": "모아 Belted Snap Faux Leather Jacket (BLACK)",
+      "url": "https://www.musinsa.com/products/7544348"
+    },
+    {
+      "label": "비아리츠 150D 멀티 압박 유발 타이즈",
+      "url": "https://www.musinsa.com/products/2370334"
+    },
+    {
+      "label": "플로리다 스튜디오 베르딘 투버클 포인티드 롱부츠 블랙 FL2826",
+      "url": "https://www.musinsa.com/products/7678331"
+    },
+    {
+      "label": "마뗑킴 FLUFFY FUR HOBO BAG IN BROWN",
+      "url": "https://www.musinsa.com/products/7679813"
+    },
+    {
+      "label": "콜릿 WOMEN 오버핏 마일드레더 블레이저 자켓 (대안)",
+      "url": "https://www.musinsa.com/products/1310956"
+    }
+  ],
+  "alt": {
+    "brand": "콜릿",
+    "name": "WOMEN 오버핏 마일드레더 블레이저 자켓",
+    "price": 68160,
+    "was": 105700,
+    "url": "https://www.musinsa.com/products/1310956",
+    "platform": "musinsa",
+    "fit": "",
+    "cons": "",
+    "note": "자켓에 15만 원을 쓰기 부담되면 콜릿의 WOMEN 오버핏 마일드레더 블레이저(68,160원 · 판매 페이지 최저가 105,700원 표기)가 대안입니다.",
+    query: "콜릿 WOMEN 오버핏 마일드레더 블레이저 자켓"
+  },
+  "ootd": [
+    {
+      "role": "아우터",
+      "brand": "모아",
+      "name": "Belted Snap Faux Leather Jacket (BLACK)",
+      "sku": "26fwl011",
+      "price": 169000,
+      "salePrice": 155350,
+      "colors": "블랙",
+      "note": "광택 있는 블랙 합성가죽, 넓은 카라와 허리끈. 이 룩의 중심.",
+      "officialUrl": "https://www.musinsa.com/products/7544348",
+      query: "모아 벨티드 스냅 페이크레더 자켓 블랙"
+    },
+    {
+      "role": "타이츠",
+      "brand": "비아리츠",
+      "name": "150D 멀티 압박 유발 타이즈",
+      "sku": "XMT003",
+      "price": 10000,
+      "salePrice": 6800,
+      "colors": "블랙",
+      "note": "비침이 적은 150데니아. 자켓과 부츠 사이를 한 색으로 잇는 역할.",
+      "officialUrl": "https://www.musinsa.com/products/2370334",
+      query: "비아리츠 150D 멀티 압박 유발 타이즈"
+    },
+    {
+      "role": "신발",
+      "brand": "플로리다 스튜디오",
+      "name": "베르딘 투버클 포인티드 롱부츠 블랙 FL2826",
+      "sku": "5022270079",
+      "price": 74800,
+      "salePrice": 50830,
+      "colors": "블랙",
+      "note": "무릎 아래 기장, 버클 두 줄, 뾰족한 앞코. 낮은 굽.",
+      "officialUrl": "https://www.musinsa.com/products/7678331",
+      query: "플로리다 스튜디오 베르딘 투버클 롱부츠 블랙"
+    },
+    {
+      "role": "가방",
+      "brand": "마뗑킴",
+      "name": "FLUFFY FUR HOBO BAG IN BROWN",
+      "sku": "MK269OBG074MBR",
+      "price": 188000,
+      "salePrice": 118440,
+      "colors": "브라운",
+      "note": "짙은 갈색 퍼 호보백. 검정 룩에서 유일하게 다른 색.",
+      "officialUrl": "https://www.musinsa.com/products/7679813",
+      query: "마뗑킴 플러피 퍼 호보백 브라운"
+    }
+  ],
+  "palette": [
+    "#1b1b1d",
+    "#2a2724",
+    "#6f4a2e"
+  ],
+  "num": 77
+},
+{
+  "id": "yunsik-suede-blouson",
+  "celeb": "김윤식",
+  "group": "배우",
+  "type": "airport",
+  "show": "공항",
+  "line": "match",
+  "scene": "2026.11.27 오후 인천국제공항 제1터미널 출국 (마카오 · Wavve 「검사실의 제안」 팬미팅 투어)",
+  "category": "outer",
+  "mood": [
+    "minimal",
+    "vintage"
+  ],
+  "headline": "브라운 스웨이드 자켓 + 블랙 모크넥",
+  "image": "assets/looks/yunsik-suede-blouson.webp?v=2026112901",
+  "imageJpg": "assets/looks/yunsik-suede-blouson.jpg?v=2026112901",
+  "model": "차우진",
+  "modelId": "cha-ujin",
+  "photo": {
+    "label": "뉴스엔 포토엔HD",
+    "kind": "photo",
+    "what": "2026.11.27 인천국제공항 제1터미널 출국 현장 촬영",
+    "url": "https://www.newsen.com/news_view.php?uid=202611271334225510"
+  },
+  "imageAlt": "스타핏픽 전속 AI 모델 차우진이 브라운 스웨이드 카라 자켓에 블랙 모크넥 니트, 블랙 와이드 슬랙스, 블랙 멀티포켓 레더 숄더백, 블랙 더비 슈즈를 착용하고 공항 카운터 앞에 서 있는 연출 컷",
+  "mediaType": "공항·출국",
+  "program": "인천국제공항",
+  "item": {
+    "brand": "데이",
+    "brandEn": "THEY",
+    "name": "스웨이드 레더 카라 블루종 자켓_BROWN",
+    "sku": "1016512",
+    "price": 99000,
+    "salePrice": 67500,
+    "saleNote": "무신사 32% 할인가 · 2026-11-29 확인",
+    "material": "스웨이드 (혼용률 상세는 판매 페이지 확인)",
+    "colors": "브라운",
+    "sizes": "판매 페이지 표기 (구매처 확인)",
+    "maker": "데이 / 한국",
+    "season": "2026 ALL",
+    "fit": "어깨선이 살짝 떨어지는 짧은 블루종, 앞 지퍼, 넓은 카라와 가슴 지퍼 포켓. 밑단은 골반 위에서 끊기는 기장",
+    "cons": "스웨이드는 물에 약해 비 오는 날 입기 어렵고, 소매가 긴 편이라 팔이 짧아 보일 수 있습니다 (구매 후기 공통 지적)",
+    "officialUrl": "https://www.musinsa.com/products/7071161"
+  },
+  "story": "11월 27일 오후 인천국제공항 제1터미널. 마카오에서 열리는 마지막 팬미팅을 위해 출국한 배우 김윤식은 한 겹만 색을 썼습니다. 갈색 스웨이드 자켓, 그 아래로 블랙 모크넥, 아래는 블랙 와이드 팬츠, 발끝은 블랙 더비. 팔에 건 가방까지 블랙입니다. 색이 하나뿐인 룩이 어색하지 않은 건 갈색의 표면과 검정의 표면이 서로 다른 재질로 나뉘어 있기 때문입니다.",
+  "point": "김윤식의 상체는 두 겹입니다. 안쪽에 검정 모크넥 니트, 바깥에 갈색 스웨이드 자켓. 자켓은 지퍼를 끝까지 올리지 않고 가슴 아래에서 멈춰, 검정 니트가 세로로 한 줄 보입니다. 어깨는 넓게 떨어지고 밑단은 골반 위에서 끊기는데, 그래서 같은 키라도 다리가 길어 보입니",
+  "verified": "뉴스엔 포토엔HD 2026.11.27 13:34 보도(유용주 기자)와 디스패치 공항 영상(2026.11.27, 김미류 기자)으로 배우 김윤식이 11월 27일 오후 인천국제공항 제1터미널을 통해 Wavve 드라마 「검사실의 제안」 팬미팅 일정으로 마카오에 출국했음을 확인했습니다. 같은 보도 사진에서 김윤식이 브라운 스웨이드 카라 자켓(앞 지퍼·가슴 지퍼 포켓)에 블랙 모크넥, 블랙 와이드 팬츠, 크고 각이 잡힌 블랙 레더 숄더백, 블랙 더비를 착용하고 차량에서 내리는 장면을 확인했습니다. 브랜드는 보도에서 확정되지 않아 같은 색·같은 실루엣의 실제 판매 제품으로 구성했고, 상품명·품번·가격은 2026-11-29 무신사 판매 페이지에서 확인했습니다.",
+  "sources": [
+    {
+      "label": "뉴스엔 포토엔HD — 김윤식 착장",
+      "url": "https://www.newsen.com/news_view.php?uid=202611271334225510"
+    },
+    {
+      "label": "데이 스웨이드 레더 카라 블루종 자켓_BROWN",
+      "url": "https://www.musinsa.com/products/7071161"
+    },
+    {
+      "label": "엘무드 베를린 울 모크넥 풀오버 니트 (2 COLOR)",
+      "url": "https://www.musinsa.com/products/5316698"
+    },
+    {
+      "label": "마인드브릿지 두굿_세미와이드 밴딩 슬랙스 - 5color MAPT01A3",
+      "url": "https://www.musinsa.com/products/3796553"
+    },
+    {
+      "label": "미세키서울 맨 Multi pocket leather shoulder bag BLACK",
+      "url": "https://www.musinsa.com/products/6068435"
+    },
+    {
+      "label": "노버크 트렉디 락피크 블랙 빈티지 더비",
+      "url": "https://www.musinsa.com/products/6116324"
+    },
+    {
+      "label": "9999아카이브 Offset Big Bag (Vegan Leather) (대안)",
+      "url": "https://www.musinsa.com/products/7502928"
+    }
+  ],
+  "alt": {
+    "brand": "9999아카이브",
+    "name": "Offset Big Bag (Vegan Leather)",
+    "price": 64500,
+    "was": 129000,
+    "url": "https://www.musinsa.com/products/7502928",
+    "platform": "musinsa",
+    "fit": "",
+    "cons": "",
+    "note": "가방에 19만 원을 쓰기 부담되면 9999아카이브의 Offset Big Bag(64,500원 · 판매 페이지 129,000원 표기)이 대안입니다.",
+    query: "9999아카이브 Offset Big Bag (Vegan Leather)"
+  },
+  "ootd": [
+    {
+      "role": "아우터",
+      "brand": "데이",
+      "name": "스웨이드 레더 카라 블루종 자켓_BROWN",
+      "sku": "1016512",
+      "price": 99000,
+      "salePrice": 67500,
+      "colors": "브라운",
+      "note": "무광 브라운 스웨이드, 넓은 카라와 앞 지퍼. 이 룩의 중심.",
+      "officialUrl": "https://www.musinsa.com/products/7071161",
+      query: "데이 스웨이드 레더 카라 블루종 자켓 브라운"
+    },
+    {
+      "role": "이너",
+      "brand": "엘무드",
+      "name": "베를린 울 모크넥 풀오버 니트 (2 COLOR)",
+      "sku": "L25FWLNT008",
+      "price": 38000,
+      "salePrice": 38000,
+      "colors": "블랙·차콜 (판매 페이지 옵션 확인)",
+      "note": "울 혼방 모크넥. 자켓 지퍼 사이로 목선만 드러냄.",
+      "officialUrl": "https://www.musinsa.com/products/5316698",
+      query: "엘무드 베를린 울 모크넥 풀오버 니트 블랙"
+    },
+    {
+      "role": "하의",
+      "brand": "마인드브릿지",
+      "name": "두굿_세미와이드 밴딩 슬랙스 - 5color MAPT01A3",
+      "sku": "MAPT01A3",
+      "price": 79900,
+      "salePrice": 37900,
+      "colors": "블랙 외 4색",
+      "note": "검정 세미와이드. 밑단이 신발 위에서 한 번 쌓이는 기장.",
+      "officialUrl": "https://www.musinsa.com/products/3796553",
+      query: "마인드브릿지 두굿 세미와이드 밴딩 슬랙스 블랙"
+    },
+    {
+      "role": "가방",
+      "brand": "미세키서울 맨",
+      "name": "Multi pocket leather shoulder bag BLACK",
+      "sku": "MSKM26SSBG05BK",
+      "price": 228000,
+      "salePrice": 193800,
+      "colors": "블랙",
+      "note": "각이 잡힌 블랙 멀티포켓 백. 어깨에 걸면 무게가 생김.",
+      "officialUrl": "https://www.musinsa.com/products/6068435",
+      query: "미세키서울 멀티 포켓 레더 숄더백 블랙"
+    },
+    {
+      "role": "신발",
+      "brand": "노버크",
+      "name": "트렉디 락피크 블랙 빈티지 더비",
+      "sku": "NOVERQ-TRACKY",
+      "price": 139800,
+      "salePrice": 57500,
+      "colors": "블랙",
+      "note": "거친 표면의 4홀 더비. 두툼한 밑창.",
+      "officialUrl": "https://www.musinsa.com/products/6116324",
+      query: "노버크 트렉디 락피크 블랙 빈티지 더비"
+    }
+  ],
+  "palette": [
+    "#5a3a26",
+    "#1b1b1d",
+    "#a9a49c"
+  ],
+  "num": 78
+}
 ];

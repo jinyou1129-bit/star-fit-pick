@@ -3,10 +3,10 @@
   <channel>
     <title>스타핏픽 — 화제 착장 전속 AI 모델 룩북과 브랜드·가격 좌표</title>
     <link>https://starfitpick.netlify.app/</link>
-    <description>드라마·예능·공항에서 화제가 된 착장을 스타핏픽 전속 AI 모델 6인이 착용한 연출 컷으로 소개하고, 원본 착장 출처·브랜드·제품명·정가·구매 좌표와 가성비 대안템을 비교합니다. 착장 포스팅 76편, 패션 가이드 20편, 검증 착장 76건, 착장 이상형 월드컵.</description>
+    <description>드라마·예능·공항에서 화제가 된 착장을 스타핏픽 전속 AI 모델 6인이 착용한 연출 컷으로 소개하고, 원본 착장 출처·브랜드·제품명·정가·구매 좌표와 가성비 대안템을 비교합니다. 착장 포스팅 78편, 패션 가이드 20편, 검증 착장 78건, 착장 이상형 월드컵.</description>
     <language>ko</language>
     <copyright>© 2026 스타핏픽</copyright>
-    <lastBuildDate>Sat, 28 Nov 2026 23:13:32 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 10:30:00 +0900</lastBuildDate>
     <pubDate>Fri, 20 Nov 2026 13:56:00 +0900</pubDate>
     <ttl>720</ttl>
     <generator>스타핏픽</generator>
@@ -16,6 +16,22 @@
       <title>스타핏픽</title>
       <link>https://starfitpick.netlify.app/</link>
     </image>
+    <item>
+      <title>김윤식 6만 7,500원 스웨이드 자켓</title>
+      <link>https://starfitpick.netlify.app/look-yunsik-suede-blouson.html</link>
+      <guid isPermaLink="true">https://starfitpick.netlify.app/look-yunsik-suede-blouson.html</guid>
+      <description>배우 김윤식이 2026.11.27 인천국제공항을 통해 마카오 팬미팅 일정으로 출국하며 입은 브라운 스웨이드 자켓 룩. 데이 스웨이드 레더 카라 블루종 67,500원부터 블랙 모크넥 니트·와이드 슬랙스·멀티포켓 레더 숄더백·블랙 더비까지 실제 판매 상품 5개와 총액 394,700원.</description>
+      <category>착장 포스팅</category>
+      <pubDate>Sun, 29 Nov 2026 10:30:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>모모 15만 5,350원 레더 자켓</title>
+      <link>https://starfitpick.netlify.app/look-momo-leather-belt-jacket.html</link>
+      <guid isPermaLink="true">https://starfitpick.netlify.app/look-momo-leather-belt-jacket.html</guid>
+      <description>트와이스 모모가 2026.11.28 김포국제공항을 통해 대만 가오슝 일정으로 출국하며 입은 블랙 레더 벨티드 자켓 룩. 모아 벨티드 스냅 페이크레더 자켓 155,350원부터 블랙 타이츠·버클 니하이 부츠·브라운 퍼 호보백까지 실제 판매 상품 4개와 총액 331,420원.</description>
+      <category>착장 포스팅</category>
+      <pubDate>Sun, 29 Nov 2026 10:20:00 +0900</pubDate>
+    </item>
     <item>
       <title>현숙 5만 4,280원 오버사이즈 셔츠</title>
       <link>https://starfitpick.netlify.app/look-iamsolo34-hyunsuk.html</link>
@@ -729,7 +745,7 @@
       <pubDate>Fri, 20 Nov 2026 07:12:00 +0900</pubDate>
     </item>
     <item>
-      <title>착장 포스팅 73편: 공항패션·예능 사복 셀럽 착장 리뷰 모음</title>
+      <title>착장 포스팅 78편: 공항패션·예능 사복 셀럽 착장 리뷰 모음</title>
       <link>https://starfitpick.netlify.app/posts.html</link>
       <guid isPermaLink="true">https://starfitpick.netlify.app/posts.html</guid>
       <description>공항패션·예능 사복·일상 착장 40편을 사진과 출처, 정품 가격, 아쉬운 점, 10만 원 이하 대안템까지 한 편씩 길게 정리했습니다.</description>
