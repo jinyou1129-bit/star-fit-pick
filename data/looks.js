@@ -6274,8 +6274,8 @@ window.SFP_LOOKS = [
   {
     "id": "iamsolo34-oksun",
     "num": 74,
-    "image": "assets/looks/iamsolo34-oksun.webp?v=2026112802",
-    "imageJpg": "assets/looks/iamsolo34-oksun.jpg?v=2026112802",
+    "image": "assets/looks/iamsolo34-oksun.webp?v=2026112923",
+    "imageJpg": "assets/looks/iamsolo34-oksun.jpg?v=2026112923",
     "photo": {"label": "SBS Plus·ENA 「나는 SOLO」 34기 방송 화면", "kind": "broadcast", "what": "34기 첫 등장, 옥순이 솔로나라 34번지로 걸어 들어오는 장면 (274회)", "url": "https://www.youtube.com/watch?v=gpbQm9Ujb88"},
     "imageAlt": "나는 SOLO 34기 옥순이 화이트 퍼프 블라우스 위에 블랙 뷔스티에를 겹쳐 입고 아이보리 짜임 토트백을 든 방송 화면",
     "celeb": "옥순",

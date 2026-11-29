@@ -225,7 +225,7 @@ ul,ol{padding:0;list-style:none}
   padding:6px 10px;border-radius:999px;backdrop-filter:blur(6px);
 }
 .card-badge.scene{left:12px;background:rgba(255,255,255,.92);color:var(--ink)}
-.card-badge.save{left:12px;top:44px;background:var(--red);color:#fff}
+.card-badge.save{left:12px;top:48px;background:var(--red);color:#fff}
 .card-credit{
   align-self:flex-start;font-size:10px;font-weight:600;color:#fff;letter-spacing:.01em;
   background:rgba(17,17,17,.46);padding:3px 7px;border-radius:6px;backdrop-filter:blur(6px);
@@ -1893,3 +1893,64 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{ou
 .faq-list p{margin-top:10px;padding-left:18px;color:var(--sub);font-size:14.5px;line-height:1.75;word-break:keep-all}
 .faq-more{margin-top:12px;font-size:13.5px;color:var(--muted)}
 .faq-more a{color:var(--blue-deep);text-decoration:underline;text-underline-offset:2px}
+
+/* =========================================================
+   V8 — 비슷한 착장 3선 · 신규 NEW 배지 · 프로그램 칩 · 플로팅 바 v2
+   ========================================================= */
+
+/* ---------- ① LOOK 상세: 이 무드와 비슷한 착장 3선 ---------- */
+.nearby-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:6px 0 14px}
+.nearby-card{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:#fff;transition:transform .18s var(--ease,ease),box-shadow .18s ease,border-color .18s ease}
+.nearby-card:hover{border-color:var(--line-strong);box-shadow:var(--shadow-1);transform:translateY(-2px)}
+.nearby-media{position:relative;display:block;background:var(--soft);overflow:hidden}
+.nearby-media img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;transition:transform .35s ease}
+.nearby-card:hover .nearby-media img{transform:scale(1.03)}
+.nearby-body{display:flex;flex-direction:column;gap:5px;padding:12px 13px 13px;min-width:0}
+.nearby-why{display:flex;flex-wrap:wrap;gap:4px}
+.nearby-why span{font-size:10.5px;font-weight:800;color:var(--blue-deep);background:var(--blue-soft);border-radius:999px;padding:3px 8px;letter-spacing:-.01em;white-space:nowrap}
+.nearby-body b{font-size:13.5px;line-height:1.42;font-weight:800;color:var(--ink);letter-spacing:-.02em;word-break:keep-all;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.nearby-body small{font-size:11.5px;color:var(--muted);line-height:1.45;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.nearby-go{font-size:11.5px;font-weight:800;color:var(--blue-deep);margin-top:auto;padding-top:2px}
+@media (max-width:760px){
+  .nearby-grid{grid-template-columns:1fr;gap:9px}
+  .nearby-card{flex-direction:row;align-items:stretch}
+  .nearby-media{flex:0 0 104px}
+  .nearby-media img{aspect-ratio:3/4;height:100%}
+  .nearby-body{padding:10px 12px;justify-content:center}
+  .nearby-body b{font-size:13px}
+}
+
+/* ---------- ② 홈·포스팅: 방금 뜬 신규 착장 NEW 배지 ---------- */
+.card-badge.new{left:auto;right:12px;top:48px;z-index:1;background:var(--ink);color:#fff;letter-spacing:.06em;font-size:10.5px;font-weight:800;border:0;box-shadow:0 6px 16px -8px rgba(17,23,32,.6)}
+.post-card .post-new{position:absolute;right:10px;top:10px;z-index:2;background:var(--ink);color:#fff;font-size:10px;font-weight:800;letter-spacing:.06em;padding:4px 8px;border-radius:999px}
+.post-card{position:relative}
+
+/* ---------- ③ 포스팅 정렬 셀렉트 ---------- */
+.post-sort{display:flex;align-items:center;gap:8px;margin:0 0 12px}
+.post-sort label{font-size:12.5px;font-weight:700;color:var(--muted)}
+.post-sort select{
+  appearance:none;border:1px solid var(--line-strong);border-radius:10px;background:#fff;
+  padding:8px 30px 8px 12px;font-size:13px;font-weight:700;color:var(--ink);
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%238b95a1' stroke-width='1.6' stroke-linecap='round'/%3E%3C/svg%3E");
+  background-repeat:no-repeat;background-position:right 11px center;
+}
+.post-sort select:focus{outline:2px solid var(--blue);outline-offset:1px}
+
+/* ---------- ④ 모바일 플로팅 바 v2: 대표 아이템 · 쿠팡 단축링크 · 닫기 ---------- */
+.sbb-info b .sbb-alt{display:block;font-size:10.5px;font-weight:700;font-style:normal;color:var(--muted);letter-spacing:-.01em}
+.sbb-btn.cta{background:linear-gradient(135deg,#f2554a 0%,#d81f26 100%);color:#fff;box-shadow:0 6px 14px -8px rgba(216,31,38,.9)}
+.sbb-btn.cta:active{filter:brightness(.96)}
+.sbb-close{
+  width:30px;height:30px;flex:0 0 30px;display:inline-flex;align-items:center;justify-content:center;
+  border:0;background:transparent;color:var(--muted);font-size:13px;line-height:1;border-radius:999px;
+}
+.sbb-close:hover{background:var(--soft);color:var(--sub)}
+@media (max-width:760px){
+  .sbb-info b{display:flex;flex-direction:column;line-height:1.22}
+  .sbb-info b .sbb-alt{line-height:1.35;margin-top:1px}
+  .sbb-info>span{line-height:1.35}
+  .sbb-btn.cta{padding:9px 11px;font-size:12px}
+}
+
+/* V8 3선 하단 사진 출처 고지 */
+.nearby-note{font-size:11.5px;line-height:1.6;color:var(--muted);margin:-2px 0 12px;word-break:keep-all}

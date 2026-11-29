@@ -6,7 +6,8 @@
      1) 히어로 사진 바로 아래 "착용 아이템" 가로 스크롤 미니 카드(번호 매칭)
      2) 모델 스펙 칩(키 · 무드 · 가상인물)
      3) 내 옷장 원클릭 저장 버튼 (index.html의 찜 카운터와 같은 localStorage)
-     4) 모바일 하단 고정 최저가/코디 바 (≤760px, 히어로 통과 후 노출)
+     4) 모바일 하단 플로팅 바 (≤760px, 대표 아이템 가격 + 쿠팡 단축링크 + 닫기)
+     5) 이 무드와 비슷한 착장 3선 (data/nearby.js 매칭 결과로 #sfp-nearby 재렌더)
    · 기존 제휴 버튼·고지 문구는 그대로 두고, 카드는 페이지 내 #buy/#more 앵커로만 연결한다.
    ========================================================= */
 (function () {
@@ -383,29 +384,91 @@
     else if (body) body.appendChild(step);
   }
 
-  /* ---------- 3) 모바일 하단 고정 바 (최저가 · 코디) ---------- */
-  var alt = look.alt || null;
-  if (alt && alt.price) {
+  /* ---------- 4) 이 무드와 비슷한 착장 3선 (data/nearby.js) ---------- */
+  function nearbyCard(r, why) {
+    var href = "look-" + encodeURIComponent(r.id) + ".html";
+    var alt = (r.c ? r.c + " " : "") + (r.h || "") + " 착장";
+    var reasons = (why && why.length ? why : ["같은 무드"]).slice(0, 2);
+    return '<a class="nearby-card" href="' + href + '">' +
+      '<span class="nearby-media"><picture>' +
+        (r.w ? '<source srcset="' + esc(r.w) + '" type="image/webp">' : "") +
+        '<img src="' + esc(r.i || r.w) + '" alt="' + esc(alt) + '" width="900" height="1200" loading="lazy" decoding="async">' +
+      "</picture></span>" +
+      '<span class="nearby-body">' +
+        '<span class="nearby-why">' + reasons.map(function (w) { return "<span>" + esc(w) + "</span>"; }).join("") + "</span>" +
+        "<b>" + esc(r.c) + " · " + esc(r.h) + "</b>" +
+        "<small>" + esc(r.p || "") + (r.pr ? " · 정품 " + esc(won(r.pr)) : "") + "</small>" +
+        '<span class="nearby-go">착장 보기 →</span>' +
+      "</span></a>";
+  }
+  function renderNearby() {
+    var host = $("#sfp-nearby");
+    if (!host) return;
+    var idx = window.SFP_LOOK_INDEX || [];
+    var map = window.SFP_NEARBY || {};
+    var picks = map[look.id] || [];
+    if (!picks.length) return;
+    var by = {};
+    idx.forEach(function (r) { by[r.id] = r; });
+    var html = picks.slice(0, 3).map(function (p) {
+      var r = by[p.id];
+      return r ? nearbyCard(r, p.why) : "";
+    }).join("");
+    if (html) host.innerHTML = html;
+  }
+  function loadNearby() {
+    if (window.SFP_NEARBY) { renderNearby(); return; }
+    var s = document.createElement("script");
+    s.src = "data/nearby.js?v=2026112923";
+    s.async = true;
+    s.onload = renderNearby;
+    document.head.appendChild(s);
+  }
+  loadNearby();
+
+  /* ---------- 3) 모바일 하단 플로팅 바 (대표 아이템 · 쿠팡 단축링크 · 닫기) ---------- */
+  var CLOSE_KEY = "sfp:sbb:closed:" + look.id;
+  var barClosed = false;
+  try { barClosed = sessionStorage.getItem(CLOSE_KEY) === "1"; } catch (e) {}
+  var mainItem = (Array.isArray(look.ootd) && look.ootd.length ? look.ootd[0] : null) || look.item || null;
+  if (mainItem && !barClosed) {
+    var cfg = window.SFP_CONFIG;
+    var itemQuery = mainItem.query || ((mainItem.brand || "") + " " + (mainItem.name || "")).trim();
+    var tracked = (window.SFP_COUPANG_LINKS || {})[itemQuery];
+    var coupangUrl = cfg && cfg.buildLink
+      ? cfg.buildLink("coupang", itemQuery)
+      : "https://www.coupang.com/np/search?q=" + encodeURIComponent(itemQuery);
+    var itemPrice = mainItem.salePrice || mainItem.price || (look.item && (look.item.salePrice || look.item.price)) || 0;
+    var alt = look.alt || null;
+    var altNote = "";
+    if (alt && alt.price && itemPrice > alt.price && alt.saveBasis !== "set") {
+      altNote = "대안 " + won(alt.price) + " · " + Math.round((1 - alt.price / itemPrice) * 100) + "%↓";
+    }
     var bar = document.createElement("div");
     bar.className = "sticky-buy-bar";
     bar.setAttribute("role", "navigation");
-    bar.setAttribute("aria-label", "빠른 이동 · 최저가 요약");
-    var saveRate = "";
-    try {
-      var op = (look.item && (look.item.salePrice || look.item.price)) || 0;
-      if (op > alt.price && op > 0 && alt.saveBasis !== "set") saveRate = Math.round((1 - alt.price / op) * 100) + "%↓";
-    } catch (e) {}
+    bar.setAttribute("aria-label", "대표 아이템 빠른 구매");
     bar.innerHTML =
-      '<div class="sbb-info"><b>' + esc(won(alt.price)) + "</b><span>대안 " + esc(saveRate) + " · " + esc(alt.brand || "") + "</span></div>" +
+      '<div class="sbb-info">' +
+        '<b>' + esc(won(itemPrice)) + (altNote ? '<em class="sbb-alt">' + esc(altNote) + "</em>" : "") + "</b>" +
+        "<span>" + esc((mainItem.brand ? mainItem.brand + " · " : "") + (mainItem.name || mainItem.role || "")) + "</span>" +
+      "</div>" +
       '<div class="sbb-actions">' +
-      '<button class="sbb-btn save" type="button" aria-pressed="false" title="내 옷장에 저장">' +
-        '<span class="save-ico" aria-hidden="true">♡</span>' +
-      "</button>" +
-      '<a class="sbb-btn" href="' + buyAnchor() + '">최저가 좌표</a>' +
+        '<a class="sbb-btn cta' + (tracked ? " tracked" : "") + '" href="' + esc(coupangUrl) + '" target="_blank" rel="noopener sponsored" title="쿠팡에서 같은 스타일 보기">쿠팡에서 보기 ↗</a>' +
+        '<button class="sbb-btn save" type="button" aria-pressed="false" title="내 옷장에 저장">' +
+          '<span class="save-ico" aria-hidden="true">♡</span>' +
+        "</button>" +
+        '<button class="sbb-close" type="button" aria-label="하단 바 닫기">✕</button>' +
       "</div>";
     document.body.appendChild(bar);
     bindSave($(".sbb-btn.save", bar));
     syncClosetUI(false);
+
+    $(".sbb-close", bar).addEventListener("click", function () {
+      bar.classList.remove("show");
+      document.body.classList.remove("has-sbb");
+      try { sessionStorage.setItem(CLOSE_KEY, "1"); } catch (e) {}
+    });
 
     var hero = $(".article-hero");
     var shown = false;

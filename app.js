@@ -24,6 +24,7 @@
     alt: { badge: "≈ 무드 대안", title: "같은 무드로 고른 다른 브랜드 제품 — 동일 제품이 아닙니다" }
   };
   var BB_LABEL = { u10: "예산 대안 10만 원 이하", u5: "예산 대안 5만 원 이하" };
+  var PROGRAM_LABEL = { "인천국제공항": "인천공항", "김포국제공항": "김포공항" };
   var LINE_LEGEND = '표기 기준 — ✓ 실착 라인: 원본 사진·방송 화면과 대조해 착용을 확인한 아이템 · ✓ 브랜드 매칭: 브랜드·품번·매장 가격을 판매처에서 확인한 실제 판매 제품(원본과 동일 제품인지는 착장 설명에 표기) · ≈ 무드 대안: 같은 무드로 고른 다른 브랜드 제품으로 동일 제품이 아닙니다.';
   function lineOf(look) { return look && look.line === "worn" ? "worn" : "match"; }
   function lineBadge(kind) {
@@ -92,7 +93,7 @@
   var closet = readCloset();
 
   /* ---------------- state ---------------- */
-  var state = { q: "", type: "", cat: "", mood: "", celeb: "", brand: "", band: "", model: "", ids: [], media: "", bb: "", budget: false, closet: false, discount: false, sort: "recent" };
+  var state = { q: "", type: "", cat: "", mood: "", celeb: "", brand: "", band: "", model: "", ids: [], media: "", bb: "", budget: false, closet: false, discount: false, program: "", sort: "recent" };
   var lastFocus = null;
 
   function readURL() {
@@ -111,7 +112,8 @@
     state.budget = p.get("budget") === "1";
     state.closet = p.get("closet") === "1";
     state.discount = p.get("discount") === "80";
-    state.sort = ["recent", "save", "price-low", "price-high"].indexOf(p.get("sort")) > -1 ? p.get("sort") : "recent";
+    state.program = p.get("program") || "";
+    state.sort = ["recent", "save", "price-low", "price-high", "discount"].indexOf(p.get("sort")) > -1 ? p.get("sort") : "recent";
   }
   function writeURL(extra) {
     var p = new URLSearchParams();
@@ -129,6 +131,7 @@
     if (state.budget) p.set("budget", "1");
     if (state.closet) p.set("closet", "1");
     if (state.discount) p.set("discount", "80");
+    if (state.program) p.set("program", state.program);
     if (state.sort !== "recent") p.set("sort", state.sort);
     if (extra && extra.look) p.set("look", extra.look);
     var qs = p.toString();
@@ -395,6 +398,7 @@
     if (state.celeb && look.celeb !== state.celeb) return false;
     if (state.model && look.modelId !== state.model) return false;
     if (state.brand && look.item.brand !== state.brand) return false;
+    if (state.program && look.program !== state.program) return false;
     if (state.band) {
       var pv = price(look);
       if (state.band === "u10" && pv > 100000) return false;
@@ -425,10 +429,17 @@
   }
   function sorted(list) {
     var arr = list.slice();
-    if (state.sort === "save") arr.sort(function (a, b) { return saveAmount(b) - saveAmount(a); });
+    if (state.sort === "recent") arr.sort(function (a, b) { return LOOKS.indexOf(b) - LOOKS.indexOf(a); });
+    else if (state.sort === "save") arr.sort(function (a, b) { return saveAmount(b) - saveAmount(a); });
+    else if (state.sort === "discount") arr.sort(function (a, b) { return saveRate(b) - saveRate(a); });
     else if (state.sort === "price-low") arr.sort(function (a, b) { return price(a) - price(b); });
     else if (state.sort === "price-high") arr.sort(function (a, b) { return price(b) - price(a); });
     return arr;
+  }
+  /* 최신 6편 — 카드 NEW 배지 */
+  function isNew(look) {
+    var i = LOOKS.indexOf(look);
+    return i > -1 && LOOKS.length - 1 - i < 6;
   }
 
   /* ---------------- card ---------------- */
@@ -458,6 +469,7 @@
         '<span class="card-scrim" aria-hidden="true"></span>' +
         '<span class="card-badge scene">' + esc(sceneLabel(look)) + "</span>" +
         (saved > 0 ? '<span class="card-badge save">대안 ' + saved + "%↓</span>" : "") +
+        (isNew(look) ? '<span class="card-badge new">NEW</span>' : "") +
         '<span class="card-cap">' +
           '<span class="card-credit">' + esc(photoCredit(look)) + "</span>" +
           "<b>" + esc(look.celeb) + "</b><i>" + esc(look.headline) + "</i>" +
@@ -504,6 +516,7 @@
     if (state.budget) parts.push("대안템 10만 원 이하");
     if (state.discount) parts.push("80%↑ 초특가 대안");
     if (state.closet) parts.push("내 옷장");
+    if (state.program) parts.push(PROGRAM_LABEL[state.program] || state.program);
     if (state.ids && state.ids.length) {
       var at = activeTag();
       parts.push(at ? at.label : state.ids.length + "벌 선택");
@@ -542,7 +555,7 @@
       var val = btn.getAttribute("data-value");
       var prop = key === "cat" ? "cat" : key;
       state[prop] = state[prop] === val ? "" : val;
-      if (prop === "brand" || prop === "band") paintQuick();
+      if (prop === "brand" || prop === "band" || prop === "program") paintQuick();
       paintChips();
       renderGrid();
       writeURL();
@@ -1623,7 +1636,18 @@
     }).length;
   }
   function buildQuick() {
-    var bw = $("#qf-brand"), bandw = $("#qf-band");
+    var bw = $("#qf-brand"), bandw = $("#qf-band"), pw = $("#qf-program");
+    if (pw) {
+      var pcount = {};
+      LOOKS.forEach(function (l) { if (l.program) pcount[l.program] = (pcount[l.program] || 0) + 1; });
+      var programs = Object.keys(pcount).filter(function (k) { return pcount[k] >= 2; }).sort(function (a, b) {
+        return pcount[b] - pcount[a] || a.localeCompare(b, "ko");
+      }).slice(0, 7);
+      pw.innerHTML = programs.map(function (k) {
+        return '<button type="button" class="chip qf-chip" data-key="program" data-value="' + esc(k) + '" aria-pressed="false">' +
+          esc(PROGRAM_LABEL[k] || k) + "<small>" + pcount[k] + "</small></button>";
+      }).join("");
+    }
     if (!bw || !bandw) return;
     var counts = {};
     LOOKS.forEach(function (l) { counts[l.item.brand] = (counts[l.item.brand] || 0) + 1; });
@@ -1644,7 +1668,7 @@
   function paintQuick() {
     $all(".qf-chip").forEach(function (btn) {
       var k = btn.getAttribute("data-key"), v = btn.getAttribute("data-value");
-      var on = (k === "brand" && state.brand === v) || (k === "band" && state.band === v);
+      var on = (k === "brand" && state.brand === v) || (k === "band" && state.band === v) || (k === "program" && state.program === v);
       btn.setAttribute("aria-pressed", on ? "true" : "false");
     });
   }
