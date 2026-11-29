@@ -586,7 +586,7 @@
       if (!l) return "";
       return "<li><div class=\"cl-info\"><a href=\"?look=" + encodeURIComponent(id) + '" data-open="' + id + '">' +
         esc(l.celeb) + " · " + esc(l.item.name) + "</a><small>" + esc(l.item.brand) + " " + won(price(l)) +
-        "</small><a class=\"cl-buy\" href=\"" + esc(altUrlOf(l)) + "\" target=\"_blank\" rel=\"noopener sponsored\">쿠팡에서 바로 보기 ↗</a></div><button type=\"button\" class=\"rm\" data-remove=\"" + id + "\">빼기</button></li>";
+        "</small><a class=\"cl-buy\" href=\"" + esc(coupangUrlOf(l)) + "\" target=\"_blank\" rel=\"noopener sponsored\">쿠팡에서 바로 보기 ↗</a></div><button type=\"button\" class=\"rm\" data-remove=\"" + id + "\">빼기</button></li>";
     }).join("");
     // hearts on cards
     $all(".heart").forEach(function (b) {
@@ -839,7 +839,7 @@
   function quizShopUrl(ids) {
     for (var i = 0; i < ids.length; i++) {
       var l = findLook(ids[i]);
-      if (l && l.alt) return altUrlOf(l);
+      if (l && l.alt) return coupangUrlOf(l);
     }
     return "https://starfitpick.netlify.app/collections.html";
   }
@@ -1064,7 +1064,7 @@
             (l.alt ? '<span class="mag-alt">대안 ' + won(l.alt.price) + ' · ' + rate + '%↓</span>' : '') + '</div>' +
           '<div class="mag-actions">' +
             '<a class="btn small" href="look-' + l.id + '.html" data-open="' + l.id + '">착장 상세</a>' +
-            '<a class="btn ghost small" href="' + esc(altUrlOf(l)) + '" target="_blank" rel="noopener sponsored">쿠팡에서 비슷한 스타일 보기 ↗</a>' +
+            '<a class="btn ghost small" href="' + esc(coupangUrlOf(l)) + '" target="_blank" rel="noopener sponsored">쿠팡에서 비슷한 스타일 보기 ↗</a>' +
           '</div>' +
         '</div>';
     }
@@ -1491,6 +1491,12 @@
   /* ---------------- 옷장 절약 계산기 ---------------- */
   function altUrlOf(l) {
     return CFG.buildLink(l.alt.platform === "official" ? "naver" : l.alt.platform, l.alt.query);
+  }
+  // 대표 아이템을 같은 무드로 쿠팡에서 찾는 추적 링크(단축 링크가 있으면 그대로 사용)
+  function coupangUrlOf(l) {
+    var q = (l.alt && l.alt.query) || (l.item.brand + " " + l.item.name);
+    if (l.alt && l.alt.query) return CFG.buildLink("coupang", l.alt.query);
+    return CFG.buildLink("coupang", q);
   }
   function closetTotals() {
     var items = closet.map(findLook).filter(Boolean);

@@ -111,7 +111,7 @@ def main():
             '      <h2 id="more">이 무드와 비슷한 착장 3선</h2>\n'
             '      <p class="section-sub-sm">무드·카테고리·프로그램이 겹치는 순서로 자동 골랐습니다. 카드를 누르면 그 착장의 정품·대안 가격까지 이어집니다.</p>\n'
             f'      <div class="nearby-grid" id="sfp-nearby" data-look="{esc(lid)}">{cards}</div>\n'
-            '      <a class="look-strip-more" href="posts.html">착장 포스팅 78편에서 더 보기 →</a>\n\n'
+            f'      <a class="look-strip-more" href="posts.html">착장 포스팅 {len(looks)}편에서 더 보기 →</a>\n\n'
         )
         s = s[:m.start()] + new + s[m.end():]
         if not DRY:

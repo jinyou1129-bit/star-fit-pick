@@ -23,6 +23,9 @@ SITE = "https://starfitpick.netlify.app/"
 VERIFY = {"google2e11e4ceacb9542c.html", "navercd9187cfed832165270bd0baef541547.html"}
 
 
+COUNT_SEEN = set()
+
+
 def pages():
     out = []
     for p in sorted(glob.glob(os.path.join(ROOT, "*.html"))):
@@ -227,8 +230,10 @@ def main():
                 works["패밀리 사이트 링크 없음"].append((name, site))
 
         for m in re.finditer(r"\d+편 전체 보기", s):
-            if m.group(0) != "78편 전체 보기":
-                works["구형 편수 문구"].append((name, m.group(0)))
+            COUNT_SEEN.add(m.group(0))
+
+    if len(COUNT_SEEN) > 1:
+        works["편수 문구 불일치"] = sorted(COUNT_SEEN)
 
     if works_products:
         works["Product 판매자 목록 항목"] = works_products[:20]

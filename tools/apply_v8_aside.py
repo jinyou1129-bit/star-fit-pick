@@ -69,7 +69,7 @@ def main():
         lis = "".join(
             f'<li><a href="look-{esc(p["id"])}.html">{esc(short(by_id[p["id"]]))}</a></li>'
             for p in picks.get(lid, [])
-        ) + '<li><a href="posts.html">78편 전체 보기 →</a></li>'
+        ) + f'<li><a href="posts.html">{len(looks)}편 전체 보기 →</a></li>'
         new_s, k = re.subn(
             r'(<h3>다른 착장 포스팅</h3>\s*<ul>).*?(</ul>)',
             lambda m: m.group(1) + lis + m.group(2),
