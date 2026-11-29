@@ -485,7 +485,7 @@
           (sale ? '<span class="price-list">' + won(look.item.price) + "</span>" : "") +
         "</div>" +
         '<div class="alt-line"><span class="alt-label">대안 · ' + esc(look.alt.brand) + '</span>' +
-          '<span class="alt-price">' + won(look.alt.price) + " <small>" + saved + "%↓</small></span></div>" +
+          '<span class="alt-price">' + won(look.alt.price) + (saved > 0 ? " <small>" + saved + "%↓</small>" : "") + "</span></div>" +
       "</div>" +
     "</article>";
   }
