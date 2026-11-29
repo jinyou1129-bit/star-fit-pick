@@ -6573,6 +6573,7 @@ window.SFP_LOOKS = [
     }
   ],
   "alt": {
+    "saveBasis": "set",
     "brand": "9999아카이브",
     "name": "Offset Big Bag (Vegan Leather)",
     "price": 64500,
