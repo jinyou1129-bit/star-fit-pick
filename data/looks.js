@@ -6348,7 +6348,7 @@ window.SFP_LOOKS = [
     "point": "사진에서 눈에 들어오는 것은 소매입니다. 셔츠 소매가 팔꿈치 아래로 넉넉하게 떨어지고, 그 사이로 원피스의 얇은 새틴이 보입니다. 셔츠는 어깨선이 떨어지는 오버사이즈라 몸에 붙지 않고, 원피스는 허리 앞을 묶어 실루엣을 한 번 잡아 줍니다. 흰색과 크림색이 거의 같은 톤이라 옷이 두 겹인데도 색은 한 가지로 읽히고, 카멜 백팩 하나가 유일하게 어두운 색으로 남습니다.",
     "verified": "SBS Plus·ENA 「나는 SOLO」 34기 첫 등장(274회, 2026.10.07 방송) 방송 화면에서 현숙이 아이보리 오버사이즈 셔츠를 풀어 걸치고, 크림색 스퀘어넥 랩 원피스(허리 앞 묶음)를 입은 채 카멜 백팩을 멘 사실 확인. 백팩은 착장 정리 글에서 틸아이다이 애들린 클래식 백팩 카멜(305,000원)로 소개되어 무신사 판매 페이지에서 같은 품명·색상·정가를 확인했습니다. 셔츠와 원피스는 착장 분석 글에서 비터셀즈 오버사이즈드 에센셜 셔츠·미치코런던 코시노 레이스 새틴 미니 드레스로 소개됐으나 공식 확인은 아니며, 이 페이지에서는 같은 브랜드의 판매 상품(레이어드 벌룬 미니 드레스)으로 맞췄습니다. 신발은 화면에 잡히지 않아 같은 톤으로 구성했습니다. 상품명·가격·품번은 2026-11-28 무신사 판매 페이지에서 확인.",
     "sources": [{"label": "SBS Plus·ENA 「나는 SOLO」 34기 방송 화면 (274회 첫 등장)", "url": "https://www.youtube.com/watch?v=gpbQm9Ujb88"}, {"label": "비터셀즈 오버사이즈드 에센셜 셔츠-아이보리", "url": "https://www.musinsa.com/products/5354751"}, {"label": "미치코런던 코시노 레이어드 벌룬 미니 드레스 아이보리", "url": "https://www.musinsa.com/products/6436720"}, {"label": "틸아이다이 Adeline classic backpack_Camel", "url": "https://www.musinsa.com/products/3138687"}, {"label": "무신사 스탠다드 우먼 우먼즈 로우 프로파일 스니커즈 [아이보리]", "url": "https://www.musinsa.com/products/7146984"}, {"label": "퍼스텐 주상절리 펜던트 실버 목걸이", "url": "https://www.musinsa.com/products/2820196"}, {"label": "노이쉬 노바 미니 백 _ 사막 카멜 (대안)", "url": "https://www.musinsa.com/products/5375117"}],
-    "alt": {"brand": "노이쉬", "name": "노바 미니 백 _ 사막 카멜", "price": 84000, "origPrice": 105000, "url": "https://www.musinsa.com/products/5375117", "platform": "musinsa", query: "노이쉬 노바 미니 백 사막 카멜", "fit": "작은 사이즈의 카멜 숄더·크로스 겸용 백", "cons": "크기가 작아 수납이 적고, 매끈한 소재라 스웨이드 표면감은 없음", "note": "백팩이 24만 원대라 부담되면 노이쉬의 노바 미니 백 사막 카멜(84,000원)이 대안입니다.", "saveBasis": "set"},
+    "alt": {"brand": "수아레", "name": "데일리 바이오 셔츠 - 10 COLOR (화이트)", "price": 39900, "origPrice": 49900, "url": "https://www.musinsa.com/products/2996536", "platform": "musinsa", "query": "수아레 데일리 바이오 셔츠 화이트", "fit": "오버핏 드롭숄더, 힙을 덮는 기장", "cons": "바이오 워싱 코튼이라 원단이 얇고, 흰색은 비침이 있음", "note": "셔츠에 5만 원 넘게 쓰기 부담되면 수아레의 데일리 바이오 셔츠 화이트(39,900원 · 정가 49,900원)가 대안입니다."},
     "ootd": [{"role": "셔츠", "brand": "비터셀즈", "name": "오버사이즈드 에센셜 셔츠-아이보리", "sku": "B257SH01IV", "price": 59000, "salePrice": 54280, "colors": "아이보리", "note": "풀어 걸치는 오버사이즈 셔츠. 이 룩의 중심.", "officialUrl": "https://www.musinsa.com/products/5354751", query: "비터셀즈 오버사이즈드 에센셜 셔츠 아이보리"}, {"role": "원피스", "brand": "미치코런던 코시노", "name": "레이어드 벌룬 미니 드레스 아이보리", "sku": "6436720", "price": 89000, "salePrice": 49840, "colors": "아이보리", "note": "크림 새틴, 스퀘어 넥. 셔츠 안에서 허리선을 만듦.", "officialUrl": "https://www.musinsa.com/products/6436720", query: "미치코런던 코시노 레이어드 벌룬 미니 드레스 아이보리"}, {"role": "가방", "brand": "틸아이다이", "name": "Adeline classic backpack_Camel", "sku": "3138687", "price": 305000, "salePrice": 244000, "colors": "카멜", "note": "방송에서 확인된 실제 카멜 가죽 백팩.", "officialUrl": "https://www.musinsa.com/products/3138687", query: "틸아이다이 애들린 클래식 백팩 카멜"}, {"role": "신발", "brand": "무신사 스탠다드 우먼", "name": "우먼즈 로우 프로파일 스니커즈 [아이보리]", "sku": "7146984", "price": 89900, "salePrice": 44890, "colors": "아이보리", "note": "아이보리 로우 스니커즈. 걸어 들어오는 장면과 맞는 톤.", "officialUrl": "https://www.musinsa.com/products/7146984", query: "무신사 스탠다드 우먼 로우 프로파일 스니커즈 아이보리"}, {"role": "목걸이", "brand": "퍼스텐", "name": "주상절리 펜던트 실버 목걸이", "sku": "2820196", "price": 89000, "salePrice": 62300, "colors": "실버", "note": "스퀘어 넥 안쪽에 작은 은빛 한 점.", "officialUrl": "https://www.musinsa.com/products/2820196", query: "퍼스텐 주상절리 펜던트 실버 목걸이"}],
     "palette": ["#f3ece0", "#e6d6bd", "#a9784f"]
   }
@@ -6653,5 +6653,306 @@ window.SFP_LOOKS = [
     "#a9a49c"
   ],
   "num": 78
+}
+,
+{
+  "id": "jisoo-brown-monotone",
+  "celeb": "지수",
+  "group": "BLACKPINK",
+  "type": "airport",
+  "show": "공항",
+  "line": "match",
+  "scene": "2026.11.28 오후 인천국제공항 제2여객터미널 출국 (인도네시아 자카르타 · 해외 프로모션 일정)",
+  "category": "outer",
+  "mood": [
+    "minimal",
+    "lovely"
+  ],
+  "headline": "브라운 톤온톤 퍼 자켓 + 와이드 슬랙스",
+  "image": "assets/looks/jisoo-brown-monotone.webp?v=2026112923",
+  "imageJpg": "assets/looks/jisoo-brown-monotone.jpg?v=2026112923",
+  "model": "서아린",
+  "modelId": "seo-arin",
+  "photo": {
+    "label": "뉴스엔 포토엔HD · 디스패치",
+    "kind": "photo",
+    "what": "2026.11.28 인천국제공항 제2여객터미널 출국 현장 촬영",
+    "url": "https://www.newsen.com/news_view.php?uid=202611282155263510"
+  },
+  "imageAlt": "스타핏픽 전속 AI 모델 서아린이 크림색 보아 크롭 퍼 자켓에 브라운 와이드 슬랙스, 아이보리 청키 스니커즈, 블랙 호보백, 베이지 볼캡을 착용하고 인천공항 앞을 걷는 연출 컷",
+  "mediaType": "공항·출국",
+  "program": "인천국제공항",
+  "item": {
+    "brand": "인터크루",
+    "brandEn": "INTERCREW",
+    "name": "우먼스 세미 크롭 인조 무스탕 L베이지",
+    "sku": "5022620174",
+    "price": 169900,
+    "salePrice": 101900,
+    "saleNote": "무신사 40% 할인가 · 2026-11-29 확인",
+    "material": "인조 무스탕 (겉감·안감 폴리에스터 계열, 상세 혼용률은 판매 페이지 표기)",
+    "colors": "라이트 베이지 (L베이지)",
+    "sizes": "판매 페이지 표기 (구매처 확인)",
+    "maker": "인터크루 / 한국",
+    "season": "2026 FW",
+    "fit": "어깨가 여유 있게 떨어지는 세미 크롭. 목을 세우는 카라와 앞 지퍼, 밑단은 골반 위에서 끝나 허리선이 드러납니다",
+    "cons": "인조 무스탕이라 털이 눌리면 결이 다시 살아나지 않고, 라이트 베이지라 소매 끝과 밑단에 때가 잘 탑니다",
+    "officialUrl": "https://www.musinsa.com/products/7627853"
+  },
+  "story": "11월 28일 오후 인천국제공항 제2여객터미널. 인도네시아 자카르타로 떠나는 블랙핑크 지수는 머리부터 발끝까지 갈색 계열로 맞추고 나왔습니다. 크림에 가까운 퍼 자켓, 짙은 갈색 와이드 팬츠, 아이보리 운동화, 검정 가방, 베이지 모자. 색을 하나로 통일했는데도 답답해 보이지 않는 건, 같은 갈색 안에서 밝기가 위에서 아래로 한 단씩 어두워지기 때문입니다.",
+  "point": "지수의 자켓은 흰색이 아니라 크림입니다. 목을 세우는 카라와 지퍼, 골반 위에서 끝나는 크롭 기장에 털이 촘촘하게 올라와 있어, 사진에서는 옷의 윤곽보다 표면의 결이 먼저 보입니다. 안쪽에는 검정 이너가 살짝 비치고, 그 아래로 짙은 갈색 팬츠가 이어집니다.",
+  "verified": "뉴스엔 포토엔HD 2026.11.28 21:55 보도(지수진 기자)와 디스패치 2026.11.28 10:02 현장영상(김미류 기자)으로 블랙핑크 지수가 11월 28일 오후 인천국제공항 제2여객터미널을 통해 인도네시아 자카르타로 출국했음을 확인했습니다. 디스패치는 이날 지수의 차림을 '브라운 톤온톤 패션'으로 전했고, 같은 기사 사진에서 크림에 가까운 털(보아·무스탕) 크롭 자켓에 짙은 갈색 와이드 팬츠, 아이보리 청키 스니커즈, 검정 호보백, 베이지 볼캡, 턱까지 올린 흰 마스크를 확인했습니다. 착용 제품의 브랜드는 보도에서 확정되지 않아 같은 색·같은 실루엣의 실제 판매 제품으로 구성했고, 상품명·품번·가격은 2026-11-29 무신사 판매 페이지에서 확인했습니다.",
+  "sources": [
+    {
+      "label": "뉴스엔 포토엔HD · 디스패치 — 지수 착장",
+      "url": "https://www.newsen.com/news_view.php?uid=202611282155263510"
+    },
+    {
+      "label": "인터크루 우먼스 세미 크롭 인조 무스탕 L베이지",
+      "url": "https://www.musinsa.com/products/7627853"
+    },
+    {
+      "label": "수아레 우먼 (우먼)울 원턱 세미 와이드 슬랙스 브라운",
+      "url": "https://www.musinsa.com/products/4385921"
+    },
+    {
+      "label": "엠엘비 빅볼청키 A NY (Ivory)",
+      "url": "https://www.musinsa.com/products/3811172"
+    },
+    {
+      "label": "테일러 스튜디오 클래식 레이디 호보백 (블랙)",
+      "url": "https://www.musinsa.com/products/6325692"
+    },
+    {
+      "label": "리 스몰 트위치로고 코튼 커브 볼캡 베이지",
+      "url": "https://www.musinsa.com/products/1771137"
+    },
+    {
+      "label": "플레이스 스튜디오 오버핏 리버시블 스웨이드 크롭 양털 자켓 무스탕 점퍼 2COLOR (대안)",
+      "url": "https://www.musinsa.com/products/3001135"
+    }
+  ],
+  "alt": {
+    "brand": "플레이스 스튜디오",
+    "name": "오버핏 리버시블 스웨이드 크롭 양털 자켓 무스탕 점퍼 2COLOR",
+    "price": 56700,
+    "origPrice": 113400,
+    "url": "https://www.musinsa.com/products/3001135",
+    "platform": "musinsa",
+    "fit": "",
+    "cons": "",
+    "note": "자켓에 10만 원을 쓰기 부담되면 플레이스 스튜디오의 오버핏 리버시블 스웨이드 크롭 양털 자켓(56,700원 · 판매 페이지 50% 표기)이 대안입니다.",
+    "query": "플레이스 스튜디오 오버핏 리버시블 스웨이드 크롭 양털 자켓 무스탕 점퍼 2COLOR"
+  },
+  "ootd": [
+    {
+      "role": "아우터",
+      "brand": "인터크루",
+      "name": "우먼스 세미 크롭 인조 무스탕 L베이지",
+      "sku": "5022620174",
+      "price": 169900,
+      "salePrice": 101900,
+      "colors": "라이트 베이지",
+      "note": "카라와 앞 지퍼, 골반 위에서 끝나는 세미 크롭. 이 룩의 중심.",
+      "officialUrl": "https://www.musinsa.com/products/7627853",
+      "query": "인터크루 우먼스 세미 크롭 인조 무스탕 라이트베이지"
+    },
+    {
+      "role": "하의",
+      "brand": "수아레 우먼",
+      "name": "(우먼)울 원턱 세미 와이드 슬랙스 브라운",
+      "sku": "SBDAWLPT011BR",
+      "price": 89000,
+      "salePrice": 58250,
+      "colors": "브라운",
+      "note": "허리 원턱, 골반부터 곧게 떨어지는 세미 와이드. 밑단이 신발 위에서 한 번 접힘.",
+      "officialUrl": "https://www.musinsa.com/products/4385921",
+      "query": "수아레 우먼 울 원턱 세미 와이드 슬랙스 브라운"
+    },
+    {
+      "role": "신발",
+      "brand": "엠엘비",
+      "name": "빅볼청키 A NY (Ivory)",
+      "sku": "3ASHC104N-50IVS",
+      "price": 75530,
+      "salePrice": 75530,
+      "colors": "아이보리",
+      "note": "아이보리 청키 러닝화. 두꺼운 밑창이 긴 팬츠 밑단을 받쳐 줌.",
+      "officialUrl": "https://www.musinsa.com/products/3811172",
+      "query": "엠엘비 빅볼청키 A NY 아이보리"
+    },
+    {
+      "role": "가방",
+      "brand": "테일러 스튜디오",
+      "name": "클래식 레이디 호보백 (블랙)",
+      "sku": "TS26SSD14BK",
+      "price": 37900,
+      "salePrice": 37900,
+      "colors": "블랙",
+      "note": "부드러운 블랙 레더 호보. 손에 들면 팔이 길어 보이는 크기.",
+      "officialUrl": "https://www.musinsa.com/products/6325692",
+      "query": "테일러 스튜디오 클래식 레이디 호보백 블랙"
+    },
+    {
+      "role": "모자",
+      "brand": "리",
+      "name": "스몰 트위치로고 코튼 커브 볼캡 베이지",
+      "sku": "LE2501CA01BE",
+      "price": 39000,
+      "salePrice": 23000,
+      "colors": "베이지",
+      "note": "코튼 커브 볼캡. 깊이 눌러 쓰면 이마가 가려져 얼굴이 작아 보임.",
+      "officialUrl": "https://www.musinsa.com/products/1771137",
+      "query": "리 스몰 트위치로고 코튼 커브 볼캡 베이지"
+    }
+  ],
+  "palette": [
+    "#efe8da",
+    "#4a3728",
+    "#1b1b1d"
+  ],
+  "num": 79
+},
+{
+  "id": "sana-burgundy-leather-coat",
+  "celeb": "사나",
+  "group": "TWICE",
+  "type": "airport",
+  "show": "공항",
+  "line": "match",
+  "scene": "2026.11.28 사나 인스타그램 공개 · 김포국제공항을 통해 대만 가오슝으로 출국한 날의 공항길 컷 (TWICE 미사모 일정)",
+  "category": "outer",
+  "mood": [
+    "chic",
+    "minimal"
+  ],
+  "headline": "버건디 레더 코트 + 블랙 터틀넥",
+  "image": "assets/looks/sana-burgundy-leather-coat.webp?v=2026112923",
+  "imageJpg": "assets/looks/sana-burgundy-leather-coat.jpg?v=2026112923",
+  "model": "윤세라",
+  "modelId": "yun-sera",
+  "photo": {
+    "label": "톱스타뉴스 · 사나 인스타그램",
+    "kind": "photo",
+    "what": "2026.11.28 사나 인스타그램 게시물 '다녀오께✈️'",
+    "url": "https://www.topstarnews.net/news/articleView.html?idxno=16288376"
+  },
+  "imageAlt": "스타핏픽 전속 AI 모델 윤세라가 버건디 레더 카코트에 블랙 하이넥 니트, 중청 스트레이트 데님, 블랙 레더 백팩을 들고 골목길을 걷는 연출 컷",
+  "mediaType": "공항·출국",
+  "program": "김포국제공항",
+  "item": {
+    "brand": "썬번프로젝트",
+    "brandEn": "SUNBURNPROJECT",
+    "name": "FAUX LEATHER CAR COAT, BURGUNDY",
+    "sku": "SBDOCT001BU",
+    "price": 219000,
+    "salePrice": 176850,
+    "saleNote": "무신사 19% 할인가 · 2026-11-29 확인",
+    "material": "합성가죽(폴리우레탄 계열) · 안감 폴리에스터 (상세 혼용률은 판매 페이지 표기)",
+    "colors": "버건디",
+    "sizes": "판매 페이지 표기 (구매처 확인)",
+    "maker": "썬번프로젝트 / 한국",
+    "season": "ALL",
+    "fit": "어깨가 크게 떨어지는 오버핏 카코트. 무릎 아래로 떨어지는 기장, 넓은 칼라, 앞 단추 여밈",
+    "cons": "합성가죽이라 접힌 자리에 주름이 남고, 버건디는 빛에 따라 갈색으로 보여 실물 색을 확인하는 편이 좋습니다",
+    "officialUrl": "https://www.musinsa.com/products/7195593"
+  },
+  "story": "11월 28일 오후, 사나는 인스타그램에 '다녀오께✈️'라는 한 줄과 사진 한 장을 올렸습니다. 같은 날 미나·모모와 함께 김포국제공항을 통해 대만 가오슝으로 떠난 날이었습니다. 사진 속 그는 흰 타일 벽이 이어지는 골목에서 짙은 버건디 가죽 코트를 걸치고 걸어 나옵니다. 안은 검정, 아래는 청바지, 손에는 검정 가방. 색은 세 가지인데 인상은 한 가지로 정리됩니다.",
+  "point": "사나의 코트는 무릎 아래까지 떨어지는 카코트입니다. 어깨가 크게 떨어지고 소매도 넓어, 안에 두꺼운 니트를 넣어도 팔이 당기지 않습니다. 색은 검정도 회색도 아닌 버건디. 겨울 공항이 대부분 검정 패딩과 회색 코트로 채워지는 시간대에, 이 한 색이 사진의 중심을 잡습니",
+  "verified": "톱스타뉴스 2026.11.28 14:28 보도(조수지 기자)로 트와이스 사나가 11월 28일 오후 인스타그램에 '다녀오께✈️'라는 글과 함께 공항길 사진을 올렸음을 확인했고, 같은 날 뉴스엔 포토엔HD 2026.11.28 11:10 보도에서 미나·사나·모모가 김포국제공항 국제선을 통해 대만 가오슝으로 출국했음을 확인했습니다. 공개된 사진에서 버건디 레드 톤의 무릎 아래 기장 레더 코트, 검정 하이넥 이너, 중청 데님, 한 손에 든 검정 레더 백팩, 머리 위로 올린 선글라스를 확인했습니다. 코트 브랜드는 공개되지 않아 같은 색·같은 실루엣의 실제 판매 제품으로 구성했고, 신발은 사진에 잡히지 않아 넣지 않았습니다. 상품명·품번·가격은 2026-11-29 무신사 판매 페이지에서 확인했습니다.",
+  "sources": [
+    {
+      "label": "톱스타뉴스 · 사나 인스타그램 — 사나 착장",
+      "url": "https://www.topstarnews.net/news/articleView.html?idxno=16288376"
+    },
+    {
+      "label": "썬번프로젝트 FAUX LEATHER CAR COAT, BURGUNDY",
+      "url": "https://www.musinsa.com/products/7195593"
+    },
+    {
+      "label": "하츠코시 OFFSET RIB HIGH NECK ZIP-UP , BLACK",
+      "url": "https://www.musinsa.com/products/7564423"
+    },
+    {
+      "label": "칙스 세미 와이드 스트레이트 데님 팬츠 중청",
+      "url": "https://www.musinsa.com/products/4647546"
+    },
+    {
+      "label": "마뗑킴 DRAW STRING RIBBON BACK PACK IN BLACK",
+      "url": "https://www.musinsa.com/products/4633600"
+    },
+    {
+      "label": "무드인사이드 신세틱 레더 카 코트_Black (대안)",
+      "url": "https://www.musinsa.com/products/7251538"
+    }
+  ],
+  "alt": {
+    "brand": "무드인사이드",
+    "name": "신세틱 레더 카 코트_Black",
+    "price": 99900,
+    "origPrice": 178000,
+    "url": "https://www.musinsa.com/products/7251538",
+    "platform": "musinsa",
+    "fit": "",
+    "cons": "",
+    "note": "코트에 17만 원을 쓰기 부담되면 무드인사이드의 신세틱 레더 카 코트 블랙(99,900원 · 판매 페이지 44% 표기)이 대안입니다.",
+    "query": "무드인사이드 신세틱 레더 카 코트_Black"
+  },
+  "ootd": [
+    {
+      "role": "아우터",
+      "brand": "썬번프로젝트",
+      "name": "FAUX LEATHER CAR COAT, BURGUNDY",
+      "sku": "SBDOCT001BU",
+      "price": 219000,
+      "salePrice": 176850,
+      "colors": "버건디",
+      "note": "무릎 아래 기장의 오버핏 카코트. 넓은 칼라와 앞 단추 여밈. 이 룩의 중심.",
+      "officialUrl": "https://www.musinsa.com/products/7195593",
+      "query": "썬번프로젝트 페이크 레더 카 코트 버건디"
+    },
+    {
+      "role": "이너",
+      "brand": "하츠코시",
+      "name": "OFFSET RIB HIGH NECK ZIP-UP , BLACK",
+      "sku": "P00000LP",
+      "price": 58470,
+      "salePrice": 58470,
+      "colors": "블랙",
+      "note": "골지 하이넥 집업. 지퍼를 반만 올려 목선을 잡음.",
+      "officialUrl": "https://www.musinsa.com/products/7564423",
+      "query": "하츠코시 오프셋 립 하이넥 집업 블랙"
+    },
+    {
+      "role": "하의",
+      "brand": "칙스",
+      "name": "세미 와이드 스트레이트 데님 팬츠 중청",
+      "sku": "5013016007",
+      "price": 49800,
+      "salePrice": 13930,
+      "colors": "중청",
+      "note": "허리에서 곧게 떨어지는 스트레이트. 긴 코트 안에서 밑단이 뭉치지 않음.",
+      "officialUrl": "https://www.musinsa.com/products/4647546",
+      "query": "칙스 세미 와이드 스트레이트 데님 팬츠 중청"
+    },
+    {
+      "role": "가방",
+      "brand": "마뗑킴",
+      "name": "DRAW STRING RIBBON BACK PACK IN BLACK",
+      "sku": "MK2600BG068VBB",
+      "price": 158000,
+      "salePrice": 99540,
+      "colors": "블랙",
+      "note": "스트랩을 풀면 백팩, 짧게 잡으면 토트. 손에 들고 걷는 장면과 맞음.",
+      "officialUrl": "https://www.musinsa.com/products/4633600",
+      "query": "마뗑킴 드로스트링 리본 백팩 블랙"
+    }
+  ],
+  "palette": [
+    "#6e1f2a",
+    "#1b1b1d",
+    "#3d5a80"
+  ],
+  "num": 80
 }
 ];

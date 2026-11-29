@@ -5,7 +5,7 @@
   · 카드를 LOOK 번호 내림차순(최신)으로 재배열한다.
   · 최신 6편에 <span class="post-new">NEW</span> 배지를 넣는다.
   · 정렬 셀렉트(#post-sort)를 한 번만 추가한다.
-  · 장면 카운터 문구(전체 78편 · 공항패션 32 · 예능 29 · 일상 17)를 실제 칩 숫자와 맞춘다.
+  · 장면 카운터 문구(전체 80편 · 공항패션 34 · 예능 29 · 일상 17)를 실제 칩 숫자와 맞춘다.
 
 실행: python3 tools/apply_v8_posts.py
 """
@@ -29,7 +29,7 @@ def main():
 
     s = POSTS.read_text(encoding="utf-8")
     blocks = re.findall(r'<a class="post-card".*?</a>', s, re.S)
-    assert len(blocks) == 78, len(blocks)
+    assert len(blocks) == 80, len(blocks)
 
     new_blocks = []
     for b in blocks:
@@ -83,7 +83,7 @@ def main():
         )
         s2 = s2.replace(summary_mark, sort_ui + summary_mark, 1)
 
-    s2 = s2.replace("<b>전체 78편</b> · 공항패션 30 · 예능 29 · 일상 17", "<b>전체 78편</b> · 공항패션 32 · 예능 29 · 일상 17")
+    s2 = s2.replace("<b>전체 78편</b> · 공항패션 30 · 예능 29 · 일상 17", "<b>전체 80편</b> · 공항패션 34 · 예능 29 · 일상 17")
     n80 = sum(1 for l in looks if B.price(l) and max(0, round((1 - (l.get("alt") or {}).get("price", B.price(l)) / B.price(l)) * 100)) >= 80)
     s2 = re.sub(r'<small id="post-heat-count">\d+</small>', f'<small id="post-heat-count">{n80}</small>', s2)
 

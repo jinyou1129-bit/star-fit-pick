@@ -48,7 +48,7 @@ def collect(repo):
             out.append((q, src))
 
     looks = open(os.path.join(repo, "data", "looks.js"), encoding="utf-8").read()
-    for q in re.findall(r'\bquery\s*:\s*"((?:[^"\\]|\\.)*)"', looks):
+    for q in re.findall(r'["\']?query["\']?\s*:\s*"((?:[^"\\]|\\.)*)"', looks):
         add(q, "looks.js")
 
     for f in sorted(os.listdir(repo)):
@@ -74,7 +74,7 @@ def collect(repo):
                 pass
 
         if f == "personal-color.html":
-            for q in re.findall(r'\bq\s*:\s*"((?:[^"\\]|\\.)*)"', src):
+            for q in re.findall(r'["\']?q["\']?\s*:\s*"((?:[^"\\]|\\.)*)"', src):
                 add(q, f + " 추천템")
 
     return out

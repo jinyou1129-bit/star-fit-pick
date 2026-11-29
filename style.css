@@ -1954,3 +1954,80 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{ou
 
 /* V8 3선 하단 사진 출처 고지 */
 .nearby-note{font-size:11.5px;line-height:1.6;color:var(--muted);margin:-2px 0 12px;word-break:keep-all}
+
+/* =========================================================
+   V9 파워 업데이트 — 매거진 히어로 · 컬렉션 · 옷장 공유
+   ========================================================= */
+
+/* ---------- ① 홈 매거진 히어로 ---------- */
+.magazine{padding:26px 0 6px}
+.mag-head{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;margin-bottom:18px}
+.mag-head h2{font-size:clamp(22px,2.5vw,30px);font-weight:800;letter-spacing:-.03em;color:var(--ink);line-height:1.25}
+.mag-head h2 em{font-style:normal;color:var(--blue)}
+.mag-head .section-sub{margin:8px 0 0}
+.mag-grid{display:grid;grid-template-columns:1.5fr 1fr;gap:18px;align-items:stretch}
+.mag-feature{position:relative;display:grid;grid-template-columns:1.05fr 1fr;border:1px solid var(--line);border-radius:var(--radius-l);overflow:hidden;background:#fff;box-shadow:var(--shadow-1);min-width:0}
+.mag-feature-media{position:relative;background:var(--soft);min-height:320px}
+.mag-feature-media img{width:100%;height:100%;object-fit:cover;display:block}
+.mag-badge{position:absolute;left:14px;top:14px;display:inline-flex;align-items:center;gap:6px;background:rgba(255,255,255,.95);color:var(--ink);font-size:11px;font-weight:800;letter-spacing:.02em;padding:6px 11px;border-radius:999px;box-shadow:0 2px 8px rgba(17,24,28,.12)}
+.mag-feature-body{padding:24px 24px 22px;display:flex;flex-direction:column;justify-content:center;gap:11px;min-width:0}
+.mag-kicker{font-size:11px;font-weight:800;letter-spacing:.14em;color:var(--blue)}
+.mag-feature-body h3{font-size:clamp(19px,1.9vw,24px);font-weight:800;line-height:1.38;letter-spacing:-.03em;color:var(--ink);word-break:keep-all}
+.mag-feature-body h3 a{color:inherit}
+.mag-meta{font-size:13px;color:var(--sub);word-break:keep-all}
+.mag-prices{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13px;color:var(--sub)}
+.mag-prices b{color:var(--ink);font-size:15px}
+.mag-prices .mag-alt{display:inline-flex;align-items:center;gap:6px;background:var(--blue-soft);color:var(--blue-deep);font-weight:800;padding:4px 10px;border-radius:999px;font-size:12px}
+.mag-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}
+.mag-rank{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:var(--radius-l);background:#fff;box-shadow:var(--shadow-1);overflow:hidden;min-width:0}
+.mag-rank-head{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:16px 18px 12px;border-bottom:1px solid var(--line)}
+.mag-rank-head b{font-size:14px;font-weight:800;letter-spacing:-.02em;color:var(--ink)}
+.mag-rank-head span{font-size:11px;font-weight:800;color:var(--red);background:#fff1f2;padding:4px 9px;border-radius:999px}
+.mag-rank-list{display:flex;flex-direction:column;flex:1}
+.mag-rank-row{display:grid;grid-template-columns:26px 62px 1fr;gap:12px;align-items:center;padding:11px 16px;border-bottom:1px solid var(--line);transition:.15s}
+.mag-rank-row:last-child{border-bottom:0}
+.mag-rank-row:hover{background:var(--soft-2)}
+.mag-rank-row .num{font-size:15px;font-weight:800;color:var(--muted);text-align:center}
+.mag-rank-row img{width:62px;height:78px;object-fit:cover;border-radius:10px;background:var(--soft)}
+.mag-rank-body{min-width:0;display:flex;flex-direction:column;gap:2px}
+.mag-rank-body b{font-size:13px;font-weight:800;color:var(--ink);letter-spacing:-.02em;display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.mag-rank-body small{font-size:11.5px;color:var(--muted)}
+.mag-rank-body .save{font-size:12px;font-weight:800;color:var(--red)}
+.mag-rank-foot{padding:12px 16px;font-size:11.5px;color:var(--muted);background:var(--soft-2);word-break:keep-all}
+
+/* ---------- ② 컬렉션 페이지 ---------- */
+.col-hero{padding:34px 0 10px}
+.col-hero h1{font-size:clamp(26px,3.2vw,40px);font-weight:800;letter-spacing:-.035em;line-height:1.28;color:var(--ink)}
+.col-hero p{margin-top:12px;font-size:15px;color:var(--sub);max-width:760px;word-break:keep-all}
+.col-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.col-chips a{display:inline-flex;align-items:center;gap:6px;background:var(--soft);color:var(--ink);font-size:13px;font-weight:700;padding:9px 14px;border-radius:999px;border:1px solid var(--line)}
+.col-chips a:hover{background:var(--blue-soft);color:var(--blue-deep);border-color:#d6e8ff}
+.col-sec{padding:34px 0 6px;border-top:1px solid var(--line);margin-top:26px}
+.col-sec:first-of-type{border-top:0;margin-top:8px}
+.col-sec .section-head{margin-bottom:16px;border-top:0;padding-top:0}
+.col-note{font-size:12.5px;color:var(--muted);margin-top:14px;word-break:keep-all}
+.col-more{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:800;color:var(--blue);margin-top:14px}
+.col-cross{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:18px 0 0}
+.col-cross a{display:block;border:1px solid var(--line);border-radius:var(--radius-m);padding:16px 18px;background:#fff;box-shadow:var(--shadow-1);transition:.15s}
+.col-cross a:hover{transform:translateY(-2px);box-shadow:var(--shadow-2)}
+.col-cross b{display:block;font-size:14px;font-weight:800;color:var(--ink)}
+.col-cross small{display:block;font-size:12px;color:var(--muted);margin-top:3px}
+
+/* ---------- ③ 내 옷장 공유 ---------- */
+.cc-share{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.cc-share button{border:1px solid var(--line-strong);background:#fff;color:var(--ink);font-size:12px;font-weight:800;padding:8px 12px;border-radius:10px}
+.cc-share button:hover{background:var(--soft)}
+.closet-list .cl-buy{display:inline-flex;align-items:center;gap:4px;font-size:11px;font-weight:800;color:#d81f26;margin-top:4px}
+.closet-list .cl-buy:hover{text-decoration:underline}
+.closet-share-note{font-size:11.5px;color:var(--muted);margin-top:8px;line-height:1.55}
+
+@media (max-width:900px){
+  .mag-grid{grid-template-columns:1fr}
+  .mag-feature{grid-template-columns:1fr}
+  .mag-feature-media{min-height:0;aspect-ratio:4/5}
+  .mag-feature-body{padding:18px 18px 20px;gap:9px}
+  .mag-head{flex-direction:column;align-items:flex-start;gap:6px}
+  .mag-rank-row{grid-template-columns:22px 54px 1fr;padding:10px 14px}
+  .mag-rank-row img{width:54px;height:68px}
+  .col-cross{grid-template-columns:1fr}
+}

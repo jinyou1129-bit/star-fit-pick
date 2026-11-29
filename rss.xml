@@ -3,10 +3,10 @@
   <channel>
     <title>스타핏픽 — 화제 착장 전속 AI 모델 룩북과 브랜드·가격 좌표</title>
     <link>https://starfitpick.netlify.app/</link>
-    <description>드라마·예능·공항에서 화제가 된 착장을 스타핏픽 전속 AI 모델 6인이 착용한 연출 컷으로 소개하고, 원본 착장 출처·브랜드·제품명·정가·구매 좌표와 가성비 대안템을 비교합니다. 착장 포스팅 78편, 패션 가이드 20편, 검증 착장 78건, 착장 이상형 월드컵.</description>
+    <description>드라마·예능·공항에서 화제가 된 착장을 스타핏픽 전속 AI 모델 6인이 착용한 연출 컷으로 소개하고, 원본 착장 출처·브랜드·제품명·정가·구매 좌표와 가성비 대안템을 비교합니다. 착장 포스팅 80편, 패션 가이드 20편, 검증 착장 80건, 착장 이상형 월드컵.</description>
     <language>ko</language>
     <copyright>© 2026 스타핏픽</copyright>
-    <lastBuildDate>Sun, 29 Nov 2026 19:23:19 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 20:07:12 +0900</lastBuildDate>
     <pubDate>Fri, 20 Nov 2026 13:56:00 +0900</pubDate>
     <ttl>720</ttl>
     <generator>스타핏픽</generator>
@@ -16,6 +16,22 @@
       <title>스타핏픽</title>
       <link>https://starfitpick.netlify.app/</link>
     </image>
+    <item>
+      <title>지수 10만 1,900원 퍼 자켓</title>
+      <link>https://starfitpick.netlify.app/look-jisoo-brown-monotone.html</link>
+      <guid isPermaLink="true">https://starfitpick.netlify.app/look-jisoo-brown-monotone.html</guid>
+      <description>블랙핑크 지수가 2026.11.28 인천국제공항 제2여객터미널을 통해 인도네시아 자카르타로 출국하며 입은 브라운 톤온톤 룩. 인터크루 세미 크롭 인조 무스탕 101,900원부터 브라운 울 와이드 슬랙스·아이보리 청키 스니커즈·블랙 호보백·베이지 볼캡까지 실제 판매 상품 5개와 총액 296,580원.</description>
+      <category>착장 포스팅</category>
+      <pubDate>Sun, 29 Nov 2026 20:10:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>사나 17만 6,850원 레더 코트</title>
+      <link>https://starfitpick.netlify.app/look-sana-burgundy-leather-coat.html</link>
+      <guid isPermaLink="true">https://starfitpick.netlify.app/look-sana-burgundy-leather-coat.html</guid>
+      <description>트와이스 사나가 2026.11.28 인스타그램에 올린 공항길 사진의 버건디 레더 코트 룩. 썬번프로젝트 페이크 레더 카코트 176,850원부터 블랙 하이넥 니트·중청 스트레이트 데님·블랙 레더 백팩까지 실제 판매 상품 4개와 총액 348,790원.</description>
+      <category>착장 포스팅</category>
+      <pubDate>Sun, 29 Nov 2026 20:05:00 +0900</pubDate>
+    </item>
     <item>
       <title>김윤식 6만 7,500원 스웨이드 자켓</title>
       <link>https://starfitpick.netlify.app/look-yunsik-suede-blouson.html</link>
@@ -745,7 +761,7 @@
       <pubDate>Fri, 20 Nov 2026 07:12:00 +0900</pubDate>
     </item>
     <item>
-      <title>착장 포스팅 78편: 공항패션·예능 사복 셀럽 착장 리뷰 모음</title>
+      <title>착장 포스팅 80편: 공항패션·예능 사복 셀럽 착장 리뷰 모음</title>
       <link>https://starfitpick.netlify.app/posts.html</link>
       <guid isPermaLink="true">https://starfitpick.netlify.app/posts.html</guid>
       <description>공항패션·예능 사복·일상 착장 40편을 사진과 출처, 정품 가격, 아쉬운 점, 10만 원 이하 대안템까지 한 편씩 길게 정리했습니다.</description>

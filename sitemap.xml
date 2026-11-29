@@ -13,6 +13,12 @@
     <priority>0.3</priority>
   </url>
   <url>
+    <loc>https://starfitpick.netlify.app/collections.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://starfitpick.netlify.app/contact.html</loc>
     <lastmod>2026-11-29</lastmod>
     <changefreq>yearly</changefreq>
@@ -289,6 +295,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://starfitpick.netlify.app/look-jisoo-brown-monotone.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://starfitpick.netlify.app/look-jiwon-aloro-velvet.html</loc>
     <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
@@ -422,6 +434,12 @@
   </url>
   <url>
     <loc>https://starfitpick.netlify.app/look-sakura-miumiu-fleece.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://starfitpick.netlify.app/look-sana-burgundy-leather-coat.html</loc>
     <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>

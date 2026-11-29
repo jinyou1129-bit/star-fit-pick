@@ -586,7 +586,7 @@
       if (!l) return "";
       return "<li><div class=\"cl-info\"><a href=\"?look=" + encodeURIComponent(id) + '" data-open="' + id + '">' +
         esc(l.celeb) + " · " + esc(l.item.name) + "</a><small>" + esc(l.item.brand) + " " + won(price(l)) +
-        "</small></div><button type=\"button\" class=\"rm\" data-remove=\"" + id + "\">빼기</button></li>";
+        "</small><a class=\"cl-buy\" href=\"" + esc(altUrlOf(l)) + "\" target=\"_blank\" rel=\"noopener sponsored\">쿠팡에서 바로 보기 ↗</a></div><button type=\"button\" class=\"rm\" data-remove=\"" + id + "\">빼기</button></li>";
     }).join("");
     // hearts on cards
     $all(".heart").forEach(function (b) {
@@ -830,9 +830,18 @@
               "</span><b>" + esc(l.celeb) + "</b><small>" + esc(l.item.brand) + " · " + won(price(l)) + "</small></a>";
           }).join("") + "</div>" +
           '<div class="quiz-actions"><button type="button" class="btn" data-mood-filter="' + best + '">' + res.name + " 코디만 보기</button>" +
+          '<a class="btn ghost" href="' + esc(quizShopUrl(res.looks)) + '" target="_blank" rel="noopener sponsored">결과 룩 쿠팡에서 보기 ↗</a>' +
+          '<a class="btn ghost" href="collections.html">컬렉션 보기</a>' +
           '<button type="button" class="btn ghost" data-retest="1">다시 테스트</button></div>' +
         "</div>";
     }
+  }
+  function quizShopUrl(ids) {
+    for (var i = 0; i < ids.length; i++) {
+      var l = findLook(ids[i]);
+      if (l && l.alt) return altUrlOf(l);
+    }
+    return "https://starfitpick.netlify.app/collections.html";
   }
   function bindQuiz() {
     $("#quiz").addEventListener("click", function (e) {
@@ -1014,6 +1023,97 @@
       var opener = e.target.closest("[data-open]");
       if (opener) { e.preventDefault(); openModal(opener.getAttribute("data-open")); }
     });
+  }
+
+  /* ---------------- V9 매거진 히어로 ---------------- */
+  function newestLook() {
+    var best = LOOKS[0] || null;
+    LOOKS.forEach(function (l) { if ((l.num || 0) >= ((best && best.num) || 0)) best = l; });
+    return best;
+  }
+  function hotAltList(n) {
+    var arr = LOOKS.filter(function (l) {
+      return l.alt && l.alt.price <= 50000 && price(l) >= 100000;
+    }).sort(function (a, b) { return saveRate(b) - saveRate(a); });
+    var out = [], seen = {};
+    arr.forEach(function (l) {
+      if (out.length >= n) return;
+      if (seen[l.celeb]) return;
+      seen[l.celeb] = 1; out.push(l);
+    });
+    arr.forEach(function (l) { if (out.length < n && out.indexOf(l) === -1) out.push(l); });
+    return out;
+  }
+  function initMagazine() {
+    var host = $("#mag-feature"), rank = $("#mag-rank-list");
+    if (!host) return;
+    var l = newestLook();
+    if (l) {
+      var ben = l.alt ? Math.max(0, price(l) - l.alt.price) : 0;
+      var rate = l.alt ? saveRate(l) : 0;
+      host.innerHTML =
+        '<a class="mag-feature-media" href="look-' + l.id + '.html" data-open="' + l.id + '" aria-label="' + esc(l.celeb + " " + l.headline + " 착장 상세") + '">' +
+          picture(l, true) +
+          '<span class="mag-badge">🔥 지금 가장 뜨거운 룩 · LOOK ' + String(l.num).padStart(2, "0") + '</span>' +
+        '</a>' +
+        '<div class="mag-feature-body">' +
+          '<p class="mag-kicker">TODAY&rsquo;S EDITOR PICK · ' + esc(sceneLabel(l)) + '</p>' +
+          '<h3><a href="look-' + l.id + '.html" data-open="' + l.id + '">' + esc(l.celeb) + ' ' + esc(l.headline) + ', ' + esc(l.item.brand) + ' ' + won(price(l)) + '</a></h3>' +
+          '<p class="mag-meta">' + esc(l.group ? l.group + " · " : "") + esc(l.scene) + '</p>' +
+          '<div class="mag-prices"><span>정품 <b>' + won(price(l)) + '</b></span>' +
+            (l.alt ? '<span class="mag-alt">대안 ' + won(l.alt.price) + ' · ' + rate + '%↓</span>' : '') + '</div>' +
+          '<div class="mag-actions">' +
+            '<a class="btn small" href="look-' + l.id + '.html" data-open="' + l.id + '">착장 상세</a>' +
+            '<a class="btn ghost small" href="' + esc(altUrlOf(l)) + '" target="_blank" rel="noopener sponsored">쿠팡에서 비슷한 스타일 보기 ↗</a>' +
+          '</div>' +
+        '</div>';
+    }
+    if (rank) {
+      var list = hotAltList(3);
+      rank.innerHTML = list.map(function (x, i) {
+        return '<a class="mag-rank-row" href="look-' + x.id + '.html" data-open="' + x.id + '">' +
+          '<span class="num">' + (i + 1) + '</span>' +
+          '<img src="' + esc(x.imageJpg || x.image) + '" alt="' + esc(x.celeb + " " + x.headline) + '" width="124" height="156" loading="lazy" decoding="async">' +
+          '<span class="mag-rank-body"><b>' + esc(x.celeb) + ' · ' + esc(x.headline) + '</b>' +
+            '<small>' + esc(x.alt.brand) + ' ' + won(x.alt.price) + '</small>' +
+            '<span class="save">' + saveRate(x) + '% 절약 · ' + won(saveAmount(x)) + ' 아낌</span></span>' +
+        '</a>';
+      }).join("");
+    }
+    var hostWrap = $("#magazine");
+    if (hostWrap) hostWrap.addEventListener("click", function (e) {
+      var opener = e.target.closest("[data-open]");
+      if (opener) { e.preventDefault(); openModal(opener.getAttribute("data-open")); }
+    });
+  }
+
+  /* ---------------- V9 옷장 공유 ---------------- */
+  function closetShareText() {
+    var t = closetTotals();
+    if (!t.items.length) return "";
+    var lines = ["내 옷장 " + t.items.length + "벌 · 정품 " + won(t.full) + " → 대안 " + won(t.alt) + " (총 " + won(t.saved) + " 절약, " + t.rate + "%)"];
+    t.items.forEach(function (l, i) {
+      lines.push((i + 1) + ". " + l.celeb + " · " + l.item.brand + " " + l.item.name + " — 정품 " + won(price(l)) + " / 대안 " + won(l.alt.price));
+    });
+    lines.push("스타핏픽 https://starfitpick.netlify.app/");
+    return lines.join("\n");
+  }
+  function closetShareURL() {
+    var ids = closet.slice();
+    if (!ids.length) return "";
+    return location.origin + location.pathname + "?shared=1&closet=1&ids=" + ids.map(encodeURIComponent).join(",");
+  }
+  function restoreSharedCloset() {
+    var p = new URLSearchParams(location.search);
+    if (p.get("shared") !== "1") return;
+    var ids = (p.get("ids") || "").split(",").filter(function (id) { return !!findLook(id); });
+    if (!ids.length) return;
+    var added = 0;
+    ids.forEach(function (id) { if (closet.indexOf(id) === -1) { closet.push(id); added++; } });
+    if (added) {
+      writeCloset(closet);
+      setTimeout(function () { toast("공유된 옷장에서 " + added + "벌을 담았습니다"); }, 600);
+    }
   }
 
   /* ---------------- 10초 핏 추천기 ---------------- */
@@ -1555,6 +1655,18 @@
       if (!compareRows().length) { toast("찜한 코디가 없습니다"); return; }
       copyText(compareText(), "구매 링크 " + compareRows().length + "개를 복사했습니다");
     });
+    var shareText = $("#cc-share-text");
+    if (shareText) shareText.addEventListener("click", function () {
+      var txt = closetShareText();
+      if (!txt) { toast("찜한 코디가 없습니다"); return; }
+      copyText(txt, "옷장 요약을 복사했습니다");
+    });
+    var shareUrl = $("#cc-share-url");
+    if (shareUrl) shareUrl.addEventListener("click", function () {
+      var url = closetShareURL();
+      if (!url) { toast("찜한 코디가 없습니다"); return; }
+      copyText(url, "공유 링크를 복사했습니다");
+    });
     var cmpClose = $("#compare-close");
     if (cmpClose) cmpClose.addEventListener("click", closeCompare);
     var cmpModal = $("#compare-modal");
@@ -1807,6 +1919,8 @@
     syncFilterMore();
     initRec();
     initPicks();
+    initMagazine();
+    restoreSharedCloset();
     initFit();
     updateClosetCalc();
     bindChips();

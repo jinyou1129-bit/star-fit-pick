@@ -16,7 +16,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "tools"))
 import build_v8_nearby as B  # noqa: E402
 
-V_LIB = "2026112923"
+V_LIB = "2026112930"
 DRY = "--dry" in sys.argv
 
 CAT_TEXT = B.CAT_TEXT
