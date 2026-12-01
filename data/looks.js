@@ -7357,5 +7357,298 @@ window.SFP_LOOKS = [
     ],
     "model": "윤세라",
     "modelId": "yun-sera"
+},
+{
+    "id": "iamsolo34-youngja-track",
+    "num": 87,
+    "imgBase": "assets/looks/iamsolo34-youngja-track",
+    "imgVer": "2026120101",
+    "image": "assets/looks/iamsolo34-youngja-track.webp?v=2026120101",
+    "imageJpg": "assets/looks/iamsolo34-youngja-track.jpg?v=2026120101",
+    "photo": {
+        "label": "SBS Plus·ENA 「나는 SOLO」 34기 방송 화면",
+        "kind": "broadcast",
+        "what": "281회, 스윙에 앉아 영철과 이야기하는 영자",
+        "url": "https://programs.sbs.co.kr/plus/iamsolo/clip/69611/22000640326"
+    },
+    "imageAlt": "나는 SOLO 34기 영자가 스윙에 앉아 아이보리 트랙 재킷과 화이트 블라우스, 옆선이 보랏빛인 회색 트랙팬츠를 입고 웃는 방송 화면",
+    "celeb": "영자",
+    "group": "나는 SOLO 34기",
+    "type": "variety",
+    "show": "예능",
+    "mediaType": "예능·연애",
+    "program": "나는 SOLO 34기",
+    "line": "match",
+    "scene": "2026.11.25 SBS Plus·ENA 「나는 SOLO」 34기 281회 (8회) 스윙 대화",
+    "category": "outer",
+    "mood": [
+        "casual",
+        "sporty"
+    ],
+    "headline": "아이보리 저지 트랙 재킷 + 화이트 퍼프 블라우스 + 사이드라인 트랙팬츠",
+    "item": {
+        "brand": "커버낫 우먼",
+        "brandEn": "COVERNAT WOMAN",
+        "name": "우먼 저지 트랙 자켓 Ivory",
+        "sku": "4806265",
+        "price": 119000,
+        "salePrice": 57720,
+        "saleNote": "무신사 무진장 51% · 2026-12-01 확인",
+        "material": "저지(스웨트) 원단 · 상세 혼용률은 판매 페이지 표기",
+        "colors": "Ivory",
+        "sizes": "판매 페이지 표기 (구매처 확인)",
+        "maker": "커버낫 / 한국",
+        "season": "2026 FW",
+        "fit": "어깨가 살짝 떨어지는 트랙 재킷, 앞 지퍼 여밈, 밑단 시보리, 검정 트리밍이 들어간 포인트",
+        "cons": "저지 재킷이라 겨울 아웃도어 단독 착용은 춥고, 아이보리는 오염에 약함",
+        "officialUrl": "https://www.musinsa.com/products/4806265"
+    },
+    "story": "281회에서 영자와 영철은 스윙에 나란히 앉습니다. 밤이고 조명은 나무 사이로 떨어집니다. 영자는 여기서 꾸민 옷 대신 트랙 재킷을 걸쳤습니다. 아이보리 바탕에 검정 여밈선이 얹혀 있고, 그 아래로 흰 블라우스 깃이 올라옵니다. 아래는 회색 트랙팬츠에 보랏빛 옆선 한 줄. 데이트 자리인데도 운동복에 가까운 차림입니다.",
+    "point": "이 룩의 중심은 재킷의 검정 여밈선입니다. 아이보리 원단 한가운데로 검정 지퍼와 단추 라인이 세로로 내려와, 같은 밝은 색 안에서도 몸의 중심이 잡힙니다. 재킷은 어깨가 떨어지고 소매가 넉넉해 팔을 앞으로 모아도 겨드랑이가 당기지 않습니다. 아래로 내려가면 색이 한 번 더 바뀝니다. 회색 팬츠 옆선을 따라 보랏빛 스트라이프가 발목까지 이어지고, 그 한 줄이 앉은 자세에서 다리 길이를 대신 재 줍니다.",
+    "verified": "SBS Plus 공식 클립(281회 「“영자님 선택할게요” 영철의 진짜 속마음」)에서 영자가 스윙에 앉아 영철과 이야기하는 장면을 확인했습니다. 화면 이름 자막으로 영자임을 확인했고, 아이보리 트랙 재킷(검정 여밈선)과 흰 블라우스 깃, 회색 트랙팬츠의 보랏빛 옆선이 보입니다. 앉은 자세라 신발은 화면에 잡히지 않아, 같은 톤의 아이보리 스니커즈로 구성했다는 점을 밝힙니다. 방송에서 의상 브랜드는 확인되지 않았습니다. 상품명·품번·가격은 2026-12-01 무신사 판매 페이지에서 확인했습니다.",
+    "sources": [
+        [
+            "SBS Plus 「나는 SOLO」 281회 클립 — 영자·영철 스윙 대화",
+            "https://programs.sbs.co.kr/plus/iamsolo/clip/69611/22000640326"
+        ],
+        [
+            "커버낫 우먼 우먼 저지 트랙 자켓 Ivory",
+            "https://www.musinsa.com/products/4806265"
+        ],
+        [
+            "콜릿 [반팔 ver.] 퍼프 리본 타이 셔츠 [WHITE]",
+            "https://www.musinsa.com/products/4918413"
+        ],
+        [
+            "카파 사이드라인 트랙팬츠 여성 3color",
+            "https://www.musinsa.com/products/4971472"
+        ],
+        [
+            "무신사 스탠다드 우먼 우먼즈 로우 프로파일 스니커즈 [아이보리]",
+            "https://www.musinsa.com/products/7146984"
+        ],
+        [
+            "트래블 져지 트랙 반팔 자켓 아이보리 (대안)",
+            "https://www.musinsa.com/products/4720620"
+        ]
+    ],
+    "alt": {
+        "brand": "트래블",
+        "name": "져지 트랙 반팔 자켓 아이보리",
+        "price": 17250,
+        "origPrice": 69000,
+        "url": "https://www.musinsa.com/products/4720620",
+        "platform": "musinsa",
+        "query": "트래블 져지 트랙 반팔 자켓 아이보리",
+        "basisRole": "아우터",
+        "basisPrice": 57720,
+        "cons": "반팔이라 소매가 짧고 지퍼 대신 단추 여밈. 겨울에는 안에 긴팔을 받쳐야 함",
+        "note": "트랙 재킷이 5만 7천 원대라 부담되면 트래블의 져지 트랙 반팔 자켓 아이보리(17,250원 · 정가 69,000원)가 대안입니다. 같은 저지 원단에 색도 비슷하지만 반팔이라 소매가 짧고, 여밈이 지퍼가 아니라 단추입니다. 지금 계절에는 안에 긴팔을 받쳐 입어야 같은 인상이 납니다."
+    },
+    "ootd": [
+        {
+            "role": "아우터",
+            "brand": "커버낫 우먼",
+            "name": "우먼 저지 트랙 자켓 Ivory",
+            "sku": "4806265",
+            "price": 119000,
+            "salePrice": 57720,
+            "colors": "Ivory",
+            "note": "아이보리 저지 트랙 재킷. 이 룩의 중심.",
+            "officialUrl": "https://www.musinsa.com/products/4806265",
+            "query": "커버낫 우먼 저지 트랙 자켓 Ivory"
+        },
+        {
+            "role": "이너",
+            "brand": "콜릿",
+            "name": "[반팔 ver.] 퍼프 리본 타이 셔츠 에어 반팔 블라우스 [WHITE]",
+            "sku": "4918413",
+            "price": 39000,
+            "salePrice": 28080,
+            "colors": "WHITE",
+            "note": "깃과 리본이 있는 화이트 블라우스. 재킷 위로 목선만 보임.",
+            "officialUrl": "https://www.musinsa.com/products/4918413",
+            "query": "콜릿 퍼프 리본 타이 셔츠 화이트"
+        },
+        {
+            "role": "하의",
+            "brand": "카파",
+            "name": "사이드라인 트랙팬츠 여성 3color",
+            "sku": "4971472",
+            "price": 26000,
+            "salePrice": 19000,
+            "colors": "그레이 계열",
+            "note": "옆선에 라인이 들어간 트랙팬츠. 보랏빛 한 줄이 포인트.",
+            "officialUrl": "https://www.musinsa.com/products/4971472",
+            "query": "카파 사이드라인 트랙팬츠 여성"
+        },
+        {
+            "role": "신발",
+            "brand": "무신사 스탠다드 우먼",
+            "name": "우먼즈 로우 프로파일 스니커즈 [아이보리]",
+            "sku": "7146984",
+            "price": 89900,
+            "salePrice": 44890,
+            "colors": "아이보리",
+            "note": "낮은 실루엣의 아이보리 스니커즈. (방송 화면에는 신발이 잡히지 않아 같은 톤으로 구성)",
+            "officialUrl": "https://www.musinsa.com/products/7146984",
+            "query": "무신사 스탠다드 우먼 로우 프로파일 스니커즈 아이보리"
+        }
+    ],
+    "palette": [
+        "#efe7cf",
+        "#1c1c1e",
+        "#b7a9c9"
+    ],
+    "model": null
+},
+{
+    "id": "goyunjung-chanel-airport",
+    "num": 88,
+    "imgBase": "assets/looks/goyunjung-chanel-airport",
+    "imgVer": "2026120101",
+    "image": "assets/looks/goyunjung-chanel-airport.webp?v=2026120101",
+    "imageJpg": "assets/looks/goyunjung-chanel-airport.jpg?v=2026120101",
+    "photo": {
+        "label": "전속 AI 모델 연출 컷 · 가상인물 포함",
+        "kind": "ai",
+        "what": "고윤정 2026.11.30 인천공항 착장을 실제 판매 상품으로 재현한 연출 컷",
+        "url": "https://www.mydaily.co.kr/page/view/2026113016472967996"
+    },
+    "imageAlt": "스타핏픽 전속 AI 모델 윤세라가 네이비와 버건디 컬러블록 니트 카디건에 화이트 티, 다크 와이드 데님, 브라운 레이스업 부츠, 블랙 퀼팅 체인백을 들고 공항을 걷는 연출 컷 (가상인물)",
+    "celeb": "고윤정",
+    "group": "배우 고윤정",
+    "type": "airport",
+    "show": "공항",
+    "mediaType": "공항·출국",
+    "program": "인천국제공항",
+    "line": "match",
+    "scene": "2026.11.30 오전 인천국제공항 출국 (샤넬 2027 공방 컬렉션 쇼 · 이탈리아 로마)",
+    "category": "knit",
+    "mood": [
+        "casual",
+        "chic"
+    ],
+    "headline": "네이비×버건디 컬러블록 카디건 + 화이트 티 + 다크 와이드 데님 + 브라운 레이스업 부츠",
+    "item": {
+        "brand": "릭크",
+        "brandEn": "LIKK",
+        "name": "소프트 컬러블록 가디건 (네이비)",
+        "sku": "4703663",
+        "price": 129000,
+        "salePrice": 77400,
+        "saleNote": "아울렛 40% · 2026-12-01 확인",
+        "material": "니트 (상세 혼용률은 판매 페이지 표기)",
+        "colors": "네이비",
+        "sizes": "판매 페이지 표기 (구매처 확인)",
+        "maker": "릭크 / 한국",
+        "season": "2026 FW",
+        "fit": "어깨가 크게 떨어지는 오버사이즈 카디건, 앞 여밈 없이 여는 구조, 밑단이 넓게 떨어지는 기장",
+        "cons": "오버사이즈라 키가 작으면 밑단이 무릎에 가깝게 내려오고, 색 대비가 강해 안에 밝은 이너가 사실상 필수",
+        "officialUrl": "https://www.musinsa.com/products/4703663"
+    },
+    "story": "11월 30일 오전 인천공항. 고윤정은 브랜드 행사로 이탈리아 로마로 떠났습니다. 공항패션이라기보다는 꾸민 흔적이 적은 차림입니다. 네이비 카디건을 크게 걸치고 그 안에 흰 티, 아래는 짙은 데님. 발에는 갈색 레이스업 부츠, 어깨에는 검정 퀼팅 체인백이 걸려 있습니다. 멀리서 보면 평범한 캐주얼인데, 색이 한 번 크게 갈라지는 카디건 하나로 사진에서는 눈에 띕니다.",
+    "point": "카디건은 네이비 바탕에 버건디 블록이 들어간 니트입니다. 앞을 여닫지 않고 그냥 걸치기 때문에, 몸의 세로선이 아니라 카디건 안쪽의 색 경계가 먼저 보입니다. 소매가 넉넉해 손등을 덮고, 밑단은 엉덩이 아래로 떨어집니다. 그 아래로 흰 티가 위쪽 몇 센티만 남습니다. 아래로 갈수록 색이 다시 어두워집니다. 짙은 데님에 갈색 부츠가 이어지고, 발등에서 레이스가 한 번 끊어 줍니다.",
+    "verified": "마이데일리(2026.11.30)는 고윤정이 샤넬 앰배서더로서 2026 코코 네쥬 컬렉션 가디건과 선글라스, 플립백을 매치해 11월 30일 인천국제공항을 통해 로마로 출국했다고 보도했습니다. 더 코리아타임스가 옮긴 엑스포츠뉴스 보도는 착장을 네이비와 버건디가 섞인 오버사이즈 니트 카디건, 화이트 톱, 루즈한 짙은 데님, 갈색 컴뱃 부츠, 검정 선글라스, 퀼팅 체인 숄더백으로 정리했고, 카디건은 800만 원대, 가방은 1,300만 원대로 전했습니다. 이 페이지의 사진은 실제 인물이 아니라 전속 AI 모델이 같은 착장을 실제 판매 상품으로 재현한 연출 컷입니다. 상품명·품번·가격은 2026-12-01 무신사 판매 페이지에서 확인했습니다.",
+    "sources": [
+        [
+            "마이데일리 — 고윤정, 샤넬로 완성한 공항패션 (2026.11.30)",
+            "https://www.mydaily.co.kr/page/view/2026113016472967996"
+        ],
+        [
+            "The Korea Times / Xportsnews — 고윤정 공항 착장 가격 (2026.11.30)",
+            "https://www.koreatimes.co.kr/lifestyle/trends/20261130/go-youn-jungs-casual-airport-look-hides-a-staggering-luxury-price-tag"
+        ],
+        [
+            "릭크 소프트 컬러블록 가디건 (네이비)",
+            "https://www.musinsa.com/products/4703663"
+        ],
+        [
+            "버커루 여성 뉴와이드 D/L톤 데님 팬츠 다크 그레이",
+            "https://www.musinsa.com/products/5406255"
+        ],
+        [
+            "팀버랜드 여성 린덴 우즈 6인치 레이스업 부츠 위트브라운",
+            "https://www.musinsa.com/products/5137524"
+        ],
+        [
+            "캔버스 베티붑 퀄팅 체인 숄더백_블랙",
+            "https://www.musinsa.com/products/3605485"
+        ],
+        [
+            "무신사 스탠다드 라운드 로우 컷 인젝션 첼시 부츠 [다크 브라운] (대안)",
+            "https://www.musinsa.com/products/4161546"
+        ]
+    ],
+    "alt": {
+        "brand": "무신사 스탠다드",
+        "name": "라운드 로우 컷 인젝션 첼시 부츠 [다크 브라운]",
+        "price": 55890,
+        "origPrice": 99900,
+        "url": "https://www.musinsa.com/products/4161546",
+        "platform": "musinsa",
+        "query": "무신사 스탠다드 라운드 로우 컷 인젝션 첼시 부츠 다크 브라운",
+        "basisRole": "신발",
+        "basisPrice": 194600,
+        "cons": "레이스가 없고 목이 짧은 첼시 부츠라 발등선이 단순해짐. 가죽 질감도 매끈한 편",
+        "note": "레이스업 부츠가 19만 원대라 부담되면 무신사 스탠다드의 라운드 로우 컷 인젝션 첼시 부츠 다크 브라운(55,890원 · 정가 99,900원)이 대안입니다. 색은 비슷하지만 레이스가 없고 목이 짧아 발등선이 단순해집니다. 바지 밑단을 덮으면 차이가 거의 나지 않고, 밑단을 접어 올릴 때만 인상이 달라집니다."
+    },
+    "ootd": [
+        {
+            "role": "아우터",
+            "brand": "릭크",
+            "name": "소프트 컬러블록 가디건 (네이비)",
+            "sku": "4703663",
+            "price": 129000,
+            "salePrice": 77400,
+            "colors": "네이비",
+            "note": "네이비·버건디 컬러블록 니트 카디건. 이 룩의 중심.",
+            "officialUrl": "https://www.musinsa.com/products/4703663",
+            "query": "릭크 소프트 컬러블록 가디건 네이비"
+        },
+        {
+            "role": "하의",
+            "brand": "버커루",
+            "name": "여성 뉴와이드 D/L톤 데님 팬츠 다크 그레이",
+            "sku": "5406255",
+            "price": 139000,
+            "salePrice": 111200,
+            "colors": "다크 그레이",
+            "note": "짙은 톤의 와이드 데님. 카디건 아래를 무겁게 잡아 줌.",
+            "officialUrl": "https://www.musinsa.com/products/5406255",
+            "query": "버커루 여성 뉴와이드 데님 팬츠 다크 그레이"
+        },
+        {
+            "role": "신발",
+            "brand": "팀버랜드",
+            "name": "여성 린덴 우즈 6인치 레이스업 부츠 위트브라운",
+            "sku": "5137524",
+            "price": 278000,
+            "salePrice": 194600,
+            "colors": "위트브라운",
+            "note": "갈색 레이스업 부츠. 데님 밑단 위로 목이 올라옴.",
+            "officialUrl": "https://www.musinsa.com/products/5137524",
+            "query": "팀버랜드 여성 린덴 우즈 레이스업 부츠 위트브라운"
+        },
+        {
+            "role": "가방",
+            "brand": "캔버스",
+            "name": "베티붑 퀄팅 체인 숄더백_블랙",
+            "sku": "3605485",
+            "price": 79000,
+            "salePrice": 39000,
+            "colors": "블랙",
+            "note": "퀼팅 체인 숄더백. 어깨에서 한 번 광택이 남.",
+            "officialUrl": "https://www.musinsa.com/products/3605485",
+            "query": "캔버스 베티붑 퀄팅 체인 숄더백 블랙"
+        }
+    ],
+    "palette": [
+        "#1f2a44",
+        "#6b1f2e",
+        "#2a2f38"
+    ],
+    "model": "윤세라",
+    "modelId": "yun-sera"
 }
 ];

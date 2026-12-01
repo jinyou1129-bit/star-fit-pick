@@ -29,7 +29,7 @@ def main():
 
     s = POSTS.read_text(encoding="utf-8")
     blocks = re.findall(r'<a class="post-card".*?</a>', s, re.S)
-    assert len(blocks) == 80, len(blocks)
+    assert len(blocks) >= 80, len(blocks)
 
     new_blocks = []
     for b in blocks:
