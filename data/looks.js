@@ -7650,5 +7650,296 @@ window.SFP_LOOKS = [
     ],
     "model": "윤세라",
     "modelId": "yun-sera"
+},
+{
+    "id": "iamsolo34-hyunsuk-navy",
+    "num": 89,
+    "imgBase": "assets/looks/iamsolo34-hyunsuk-navy",
+    "imgVer": "2026120201",
+    "image": "assets/looks/iamsolo34-hyunsuk-navy.webp?v=2026120201",
+    "imageJpg": "assets/looks/iamsolo34-hyunsuk-navy.jpg?v=2026120201",
+    "photo": {
+        "label": "SBS Plus·ENA 「나는 SOLO」 34기 방송 화면",
+        "kind": "broadcast",
+        "what": "281회, 밤 피크닉 테이블에서 영호와 이야기하는 현숙",
+        "url": "https://programs.sbs.co.kr/plus/iamsolo/clip/69611/22000640332"
+    },
+    "imageAlt": "나는 SOLO 34기 현숙이 밤 피크닉 테이블에 앉아 네이비 크루넥 스웨트셔츠와 라이트 그레이 와이드 팬츠를 입고 영호와 이야기하는 방송 화면",
+    "celeb": "현숙",
+    "group": "나는 SOLO 34기",
+    "type": "variety",
+    "show": "예능",
+    "mediaType": "예능·연애",
+    "program": "나는 SOLO 34기",
+    "line": "match",
+    "scene": "2026.11.25 SBS Plus·ENA 「나는 SOLO」 34기 281회 (8회) 야간 피크닉 데이트",
+    "category": "top",
+    "mood": [
+        "casual",
+        "street"
+    ],
+    "headline": "네이비 크루넥 스웨트셔츠 + 라이트 그레이 와이드 팬츠 + 올화이트 스니커즈",
+    "item": {
+        "brand": "무신사 스탠다드",
+        "brandEn": "MUSINSA STANDARD",
+        "name": "스웨트셔츠 [네이비]",
+        "sku": "3765095",
+        "price": 29900,
+        "salePrice": 29900,
+        "saleNote": "무신사 선착순 특가 · 2026-12-02 확인",
+        "material": "코튼 기반 스웨트 원단 · 상세 혼용률은 판매 페이지 표기",
+        "colors": "네이비",
+        "sizes": "판매 페이지 표기 (구매처 확인)",
+        "maker": "무신사 스탠다드 / 한국",
+        "season": "2026 FW",
+        "fit": "크루넥 스웨트셔츠, 어깨가 자연스럽게 떨어지는 오버핏, 밑단 시보리",
+        "cons": "한 장만 입기에는 겨울에 얇을 수 있고, 네이비는 세탁에서 첫 빨apt 때 색 빠짐이 있을 수 있음",
+        "officialUrl": "https://www.musinsa.com/products/3765095"
+    },
+    "story": "281회의 마지막 데이트에서 현숙은 밤 피크닉 테이블에 앉습니다. 상대는 영호. 이날 옷은 꾸민 듯 안 듯한 한 벌입니다. 네이비 크루넥 스웨트셔츠에 가슴에는 흰 폼 브로치 한 점. 아래는 라이트 그레이 와이드 팬츠로 다리 쪽을 밝게 열어 두었습니다. 촛불 대신 스트링 라이트가 사이에서 흐르는 자리였지만, 옷은 사진 속에서 조용합니다.",
+    "point": "이 룩의 센터는 색 온도의 방향입니다. 위는 네이비로 가라앉고 아래는 그레이로 밝아집니다. 보통 데이트 룩은 위를 밝히고 아래를 어둡게 하는데, 현숙은 그 방향을 뒤집었습니다. 그래서 얼굴 주변이 어두운 옷에 눌리지 않고, 오히려 하의가 밝아 앉은 자세의 다리 라인이 길게 읽힙니다. 가슴의 흰 폼 브로치는 어두운 상의 한가운데에서 점 하나로 남아, 목 장식 없이도 목선 위로 시선이 올라오게 만듭니다.",
+    "verified": "SBS Plus 공식 클립(281회 「설레는 영호와 현숙의 대화.. 하지만 영호의 속마음은?」, 2026.11.25 방송)에서 현숙이 밤 피크닉 테이블에 앉아 영호와 이야기하는 장면을 확인했습니다. 네이비 크루넥 스웨트셔츠와 라이트 그레이 와이드 팬츠가 화면에 보입니다. 앉은 자세와 테이블에 가려 신발은 화면에 잡히지 않아, 같은 톤의 올화이트 스니커즈로 구성했다는 점을 밝힙니다. 방송에서 의상 브랜드는 확인되지 않았습니다. 상품명·품번·가격은 2026-12-02 무신사 판매 페이지에서 확인했습니다.",
+    "sources": [
+        [
+            "SBS Plus 「나는 SOLO」 281회 클립 — 설레는 영호와 현숙의 대화",
+            "https://programs.sbs.co.kr/plus/iamsolo/clip/69611/22000640332"
+        ],
+        [
+            "무신사 스탠다드 스웨트셔츠 [네이비]",
+            "https://www.musinsa.com/products/3765095"
+        ],
+        [
+            "그랜디오시티 사이드 턱 와이드핏 트레이닝 밴딩 팬츠 (그레이)",
+            "https://www.musinsa.com/products/5637429"
+        ],
+        [
+            "무신사 스탠다드 독일군 스니커즈 [올 화이트]",
+            "https://www.musinsa.com/products/1652109"
+        ],
+        [
+            "무신사 스탠다드 우먼 우먼즈 더블 니트 칼라드 반소매 스웨트셔츠 [네이비] (대안)",
+            "https://www.musinsa.com/products/6644820"
+        ]
+    ],
+    "alt": {
+        "brand": "무신사 스탠다드 우먼",
+        "name": "우먼즈 더블 니트 칼라드 반소매 스웨트셔츠 [네이비]",
+        "price": 3990,
+        "origPrice": 29900,
+        "url": "https://www.musinsa.com/products/6644820",
+        "platform": "musinsa",
+        "query": "무신사 스탠다드 우먼 더블 니트 칼라드 반소매 스웨트셔츠 네이비",
+        "basisRole": "상의",
+        "basisPrice": 29900,
+        "cons": "반소매라 소매가 없어 겨울에는 긴팔 이너나 셔츠를 받쳐 입어야 함",
+        "note": "스웨트셔츠가 2만 9,900원이어도 더 싼 것을 원하면 무신사 스탠다드 우먼의 더블 니트 칼라드 반소매 스웨트셔츠 네이비(3,990원 · 정가 29,900원)가 대안입니다. 같은 네이비 크루넥 계열이지만 소매가 없으니, 지금 계절에는 안에 화이트 긴팔을 받쳐 층을 만들어야 같은 인상이 납니다."
+    },
+    "ootd": [
+        {
+            "role": "상의",
+            "brand": "무신사 스탠다드",
+            "name": "스웨트셔츠 [네이비]",
+            "sku": "3765095",
+            "price": 29900,
+            "salePrice": 29900,
+            "colors": "네이비",
+            "note": "네이비 크루넥 스웨트셔츠. 이 룩의 중심.",
+            "officialUrl": "https://www.musinsa.com/products/3765095",
+            "query": "무신사 스탠다드 스웨트셔츠 네이비"
+        },
+        {
+            "role": "하의",
+            "brand": "그랜디오시티",
+            "name": "사이드 턱 와이드핏 트레이닝 밴딩 팬츠 (그레이)",
+            "sku": "5637429",
+            "price": 46900,
+            "salePrice": 14900,
+            "colors": "그레이",
+            "note": "밝은 그레이 와이드 팬츠. 네이비 상의와 색 방향을 뒤집는 역할.",
+            "officialUrl": "https://www.musinsa.com/products/5637429",
+            "query": "그랜디오시티 와이드핏 트레이닝 밴딩 팬츠 그레이"
+        },
+        {
+            "role": "신발",
+            "brand": "무신사 스탠다드",
+            "name": "독일군 스니커즈 [올 화이트]",
+            "sku": "1652109",
+            "price": 79900,
+            "salePrice": 39900,
+            "colors": "올 화이트",
+            "note": "올화이트 스니커즈. (방송 화면에는 신발이 잡히지 않아 같은 톤으로 구성)",
+            "officialUrl": "https://www.musinsa.com/products/1652109",
+            "query": "무신사 스탠다드 독일군 스니커즈 올화이트"
+        }
+    ],
+    "palette": [
+        "#23283d",
+        "#c9c9c4",
+        "#f4f2ec"
+    ],
+    "model": null
+},
+{
+    "id": "wonyoung-ugg-cardigan",
+    "num": 90,
+    "imgBase": "assets/looks/wonyoung-ugg-cardigan",
+    "imgVer": "2026120201",
+    "image": "assets/looks/wonyoung-ugg-cardigan.webp?v=2026120201",
+    "imageJpg": "assets/looks/wonyoung-ugg-cardigan.jpg?v=2026120201",
+    "photo": {
+        "label": "전속 AI 모델 연출 컷 · 가상인물 포함",
+        "kind": "ai",
+        "what": "장원영 2026.12.01 어그 도산 홀리데이 이벤트 착장을 실제 판매 상품으로 재현한 연출 컷",
+        "url": "https://www.xportsnews.com/article/2224673"
+    },
+    "imageAlt": "스타핏픽 전속 AI 모델 서아린이 화이트 골지 터틀넥 니트에 아이보리 니트 카디건, 크림 스웨이드 미니스커트, 베이지 퍼 롱부츠, 노르딕 패턴 머플러를 입고 연말 스토어 앞에 선 연출 컷",
+    "celeb": "장원영",
+    "group": "IVE",
+    "type": "daily",
+    "show": "일상",
+    "mediaType": "행사·일상",
+    "program": "어그 도산 플래그십 스토어",
+    "line": "match",
+    "headline": "화이트 터틀넥 + 아이보리 리본 카디건 + 크림 스웨이드 미니스커트 + 베이지 퍼 롱부츠",
+    "item": {
+        "brand": "에잇세컨즈",
+        "brandEn": "8SECONDS",
+        "name": "리본 포인트 카디건 아이보리",
+        "sku": "4784307",
+        "price": 59900,
+        "salePrice": 35900,
+        "saleNote": "무신사 무진장 40% · 2026-12-02 확인",
+        "material": "니트 (상세 혼용률은 판매 페이지 표기)",
+        "colors": "아이보리",
+        "sizes": "판매 페이지 표기 (구매처 확인)",
+        "maker": "에잇세컨즈 / 한국",
+        "season": "2026 FW",
+        "fit": "리본 디테일이 들어간 니트 카디건, 여유 있는 오버핏 실루엣",
+        "cons": "아이보리 니트는 세탁 시 관리가 까다롭고, 루즈한 핏이라 키가 작으면 소매 길이가 남을 수 있음",
+        "officialUrl": "https://www.musinsa.com/products/4784307"
+    },
+    "story": "12월 1일 오전 서울 강남구 어그 도산 플래그십 스토어. 장원영은 연말 홀리데이 이벤트 포토월에 나섰습니다. 화이트 골지 터틀넥 위에 레이스 러플과 리본 스트링이 들어간 아이보리 니트 카디건을 겹쳤고, 아래는 크림 베이지 스웨이드 미니스커트. 발에는 퍼 디테일과 리본이 들어간 베이지 롱부츠, 목에는 브라운과 블랙 배색의 노르딕 패턴 머플러를 둘렀습니다. 묶은 번 헤어가 목선과 카디건 프릴을 그대로 드러냅니다.",
+    "point": "이 룩은 박스 세 개로 조립됩니다. 위에서부터 화이트 터틀넥, 아이보리 카디건, 그리고 크림 스커트. 같은 밝은 계열 세 장을 쓰는데, 소재의 질감이 각각 다릅니다. 골지의 세로 결, 니트의 부드러운 표면, 스웨이드의 깔린 질감. 질감이 갈라지지 않으면 같은 색 안에서 옷이 하나로 뭉개지는데, 여기서는 세 표면이 각자 읽힙니다. 여기에 베이지 퍼 롱부츠가 다리를 지워 버리고, 노르딕 머플러의 브라운 패턴이 전체에서 유일한 어두운 패턴으로 얼굴 아래 프레임을 만듭니다.",
+    "verified": "엑스포츠뉴스(2026.12.01)와 OSEN(2026.12.02) 보도에서 장원영이 12월 1일 서울 강남구 어그 도산 플래그십 스토어 홀리데이 이벤트 포토월에서 화이트 골지 터틀넥 니트에 레이스 러플·페플럼·리본 스트링 디테일의 아이보리 니트 카디건, 스웨이드 질감의 크림 베이지 미니스커트, 퍼 디테일과 측면 리본이 들어간 베이지 미들 롱부츠, 브라운·블랙 배색 노르딕 패턴 니트 머플러를 매치했다고 보도한 내용을 근거로 구성했습니다. 실제 착용 사진은 언론사 보도사진이라 무단 전재할 수 없어, 이 페이지의 사진은 전속 AI 모델이 같은 착장을 실제 판매 상품으로 재현한 연출 컷입니다. 사진 속 인물은 장원영이 아닙니다. 상품명·품번·가격은 2026-12-02 무신사 판매 페이지에서 확인했습니다.",
+    "sources": [
+        [
+            "엑스포츠뉴스 — '겨울 여친룩의 정석' 장원영 (2026.12.01)",
+            "https://www.xportsnews.com/article/2224673"
+        ],
+        [
+            "OSEN — 수지·장원영·윤아 겨울 패션 (2026.12.02)",
+            "https://www.chosun.com/entertainments/broadcast/2026/12/02/MYZWIOLEMFSWIMJXMI3TAYZWMY/"
+        ],
+        [
+            "아주경제 — [포토] 장원영, '겨울 패션도 찰떡' (2026.12.01)",
+            "https://www.ajunews.com/view/20261201112746788"
+        ],
+        [
+            "에잇세컨즈 리본 포인트 카디건 아이보리",
+            "https://www.musinsa.com/products/4784307"
+        ],
+        [
+            "클레이스 올리비아 골지 터틀넥 니트 크림화이트",
+            "https://www.musinsa.com/products/5444413"
+        ],
+        [
+            "혜영킴 코오드 세트 스웨이드 미니 스커트 라이트 베이지",
+            "https://www.musinsa.com/products/5857353"
+        ],
+        [
+            "기호 포트렐 퍼 부츠 베이지",
+            "https://www.musinsa.com/products/5535501"
+        ],
+        [
+            "제너럴아이디어 UNISEX 노르딕 머플러",
+            "https://www.musinsa.com/products/5678658"
+        ],
+        [
+            "기호 버크모어 퍼 부츠 베이지 (대안)",
+            "https://www.musinsa.com/products/5535692"
+        ]
+    ],
+    "alt": {
+        "brand": "기호",
+        "name": "버크모어 퍼 부츠 베이지",
+        "price": 81320,
+        "origPrice": 139000,
+        "url": "https://www.musinsa.com/products/5535692",
+        "platform": "musinsa",
+        "query": "기호 버크모어 퍼 부츠 베이지",
+        "basisRole": "신발",
+        "basisPrice": 126230,
+        "cons": "포트렐보다 기장이 짧아 무릎 아래 중간 기장이며, 측면 리본 장식은 없음",
+        "note": "퍼 롱부츠가 12만 원대라 부담되면 같은 브랜드 기호의 버크모어 퍼 부츠 베이지(81,320원 · 정가 139,000원)가 대안입니다. 양털 퍼 포인트와 베이지 톤은 같지만 기장이 조금 짧고 리본 장식은 없습니다. 미니스커트와 함께 신으면 퍼 라인이 그 역할을 대신합니다."
+    },
+    "ootd": [
+        {
+            "role": "이너",
+            "brand": "클레이스",
+            "name": "올리비아 골지 터틀넥 니트 크림화이트",
+            "sku": "5444413",
+            "price": 43060,
+            "salePrice": 40900,
+            "colors": "크림화이트",
+            "note": "화이트 골지 터틀넥. 목선과 카디건 사이의 바탕.",
+            "officialUrl": "https://www.musinsa.com/products/5444413",
+            "query": "클레이스 올리비아 골지 터틀넥 니트 크림화이트"
+        },
+        {
+            "role": "아우터",
+            "brand": "에잇세컨즈",
+            "name": "리본 포인트 카디건 아이보리",
+            "sku": "4784307",
+            "price": 59900,
+            "salePrice": 35900,
+            "colors": "아이보리",
+            "note": "리본 디테일 아이보리 니트 카디건. 이 룩의 중심.",
+            "officialUrl": "https://www.musinsa.com/products/4784307",
+            "query": "에잇세컨즈 리본 포인트 카디건 아이보리"
+        },
+        {
+            "role": "하의",
+            "brand": "혜영킴",
+            "name": "코오드 세트 스웨이드 미니 스커트 라이트 베이지",
+            "sku": "5857353",
+            "price": 83700,
+            "salePrice": 83700,
+            "colors": "라이트 베이지",
+            "note": "스웨이드 질감의 크림 미니스커트.",
+            "officialUrl": "https://www.musinsa.com/products/5857353",
+            "query": "혜영킴 스웨이드 미니 스커트 라이트 베이지"
+        },
+        {
+            "role": "신발",
+            "brand": "기호",
+            "name": "포트렐 퍼 부츠 베이지",
+            "sku": "5535501",
+            "price": 198000,
+            "salePrice": 126230,
+            "colors": "베이지",
+            "note": "퍼 디테일이 들어간 베이지 미들 롱부츠.",
+            "officialUrl": "https://www.musinsa.com/products/5535501",
+            "query": "기호 포트렐 퍼 부츠 베이지"
+        },
+        {
+            "role": "액세서리",
+            "brand": "제너럴아이디어",
+            "name": "UNISEX 노르딕 머플러",
+            "sku": "5678658",
+            "price": 49000,
+            "salePrice": 29400,
+            "colors": "브라운 계열",
+            "note": "브라운·블랙 배색 노르딕 패턴 머플러.",
+            "officialUrl": "https://www.musinsa.com/products/5678658",
+            "query": "제너럴아이디어 노르딕 머플러"
+        }
+    ],
+    "palette": [
+        "#f4efe6",
+        "#e6d3b3",
+        "#6b4a33"
+    ],
+    "model": "서아린",
+    "modelId": "seo-arin"
 }
 ];
