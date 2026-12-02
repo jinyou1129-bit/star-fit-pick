@@ -225,12 +225,12 @@
   });
   host.innerHTML = html;
   var altBuy = {"brand": "트래블", "name": "져지 트랙 반팔 자켓 아이보리", "price": 17250, "origPrice": 69000, "url": "https://www.musinsa.com/products/4720620", "platform": "musinsa", "query": "트래블 져지 트랙 반팔 자켓 아이보리", "basisRole": "아우터", "basisPrice": 57720, "cons": "반팔이라 소매가 짧고 지퍼 대신 단추 여밈. 겨울에는 안에 긴팔을 받쳐야 함", "note": "트랙 재킷이 5만 7천 원대라 부담되면 트래블의 져지 트랙 반팔 자켓 아이보리(17,250원 · 정가 69,000원)가 대안입니다. 같은 저지 원단에 색도 비슷하지만 반팔이라 소매가 짧고, 여밈이 지퍼가 아니라 단추입니다. 지금 계절에는 안에 긴팔을 받쳐 입어야 같은 인상이 납니다."};
-  var nvAltBuy = cfg.naverPick(altBuy.q);
+  var nvAltBuy = cfg.naverPick(altBuy.q || altBuy.query);
   host.insertAdjacentHTML('beforeend',
     '<div class="buy-col"><p class="buy-kicker">대안 · ' + esc(altBuy.name) + ' · ' + altBuy.price.toLocaleString('ko-KR') + '원</p>' +
     '<div class="buy-row">' +
     (nvAltBuy ? a(nvAltBuy.u, '네이버 쇼핑커넥트 ↗', 'cta cta-naver') : '') +
-    a(cfg.buildLink('coupang', altBuy.q), '쿠팡에서 비슷한 스타일 보기 ↗', 'cta cta-coupang' + (nvAltBuy ? '' : ' wide')) +
+    a(cfg.buildLink('coupang', altBuy.q || altBuy.query), '쿠팡에서 비슷한 스타일 보기 ↗', 'cta cta-coupang' + (nvAltBuy ? '' : ' wide')) +
     a(altBuy.url, '원본 상품·품번 참고 ↗', 'chip') +
     '</div></div>');
   var nvLook = (window.SFP_NAVER_BY_LOOK || {})[LOOK_ID];

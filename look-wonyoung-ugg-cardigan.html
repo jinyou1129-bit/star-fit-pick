@@ -225,12 +225,12 @@
   });
   host.innerHTML = html;
   var altBuy = {"brand": "기호", "name": "버크모어 퍼 부츠 베이지", "price": 81320, "origPrice": 139000, "url": "https://www.musinsa.com/products/5535692", "platform": "musinsa", "query": "기호 버크모어 퍼 부츠 베이지", "basisRole": "신발", "basisPrice": 126230, "cons": "포트렐보다 기장이 짧아 무릎 아래 중간 기장이며, 측면 리본 장식은 없음", "note": "퍼 롱부츠가 12만 원대라 부담되면 같은 브랜드 기호의 버크모어 퍼 부츠 베이지(81,320원 · 정가 139,000원)가 대안입니다. 양털 퍼 포인트와 베이지 톤은 같지만 기장이 조금 짧고 리본 장식은 없습니다. 미니스커트와 함께 신으면 퍼 라인이 그 역할을 대신합니다."};
-  var nvAltBuy = cfg.naverPick(altBuy.q);
+  var nvAltBuy = cfg.naverPick(altBuy.q || altBuy.query);
   host.insertAdjacentHTML('beforeend',
     '<div class="buy-col"><p class="buy-kicker">대안 · ' + esc(altBuy.name) + ' · ' + altBuy.price.toLocaleString('ko-KR') + '원</p>' +
     '<div class="buy-row">' +
     (nvAltBuy ? a(nvAltBuy.u, '네이버 쇼핑커넥트 ↗', 'cta cta-naver') : '') +
-    a(cfg.buildLink('coupang', altBuy.q), '쿠팡에서 비슷한 스타일 보기 ↗', 'cta cta-coupang' + (nvAltBuy ? '' : ' wide')) +
+    a(cfg.buildLink('coupang', altBuy.q || altBuy.query), '쿠팡에서 비슷한 스타일 보기 ↗', 'cta cta-coupang' + (nvAltBuy ? '' : ' wide')) +
     a(altBuy.url, '원본 상품·품번 참고 ↗', 'chip') +
     '</div></div>');
   var nvLook = (window.SFP_NAVER_BY_LOOK || {})[LOOK_ID];

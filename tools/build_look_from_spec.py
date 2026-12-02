@@ -103,12 +103,12 @@ BUY_JS = """
   });
   host.innerHTML = html;
   var altBuy = __ALT__;
-  var nvAltBuy = cfg.naverPick(altBuy.q);
+  var nvAltBuy = cfg.naverPick(altBuy.q || altBuy.query);
   host.insertAdjacentHTML('beforeend',
     '<div class="buy-col"><p class="buy-kicker">대안 · ' + esc(altBuy.name) + ' · ' + altBuy.price.toLocaleString('ko-KR') + '원</p>' +
     '<div class="buy-row">' +
     (nvAltBuy ? a(nvAltBuy.u, '네이버 쇼핑커넥트 ↗', 'cta cta-naver') : '') +
-    a(cfg.buildLink('coupang', altBuy.q), '쿠팡에서 비슷한 스타일 보기 ↗', 'cta cta-coupang' + (nvAltBuy ? '' : ' wide')) +
+    a(cfg.buildLink('coupang', altBuy.q || altBuy.query), '쿠팡에서 비슷한 스타일 보기 ↗', 'cta cta-coupang' + (nvAltBuy ? '' : ' wide')) +
     a(altBuy.url, '원본 상품·품번 참고 ↗', 'chip') +
     '</div></div>');
   var nvLook = (window.SFP_NAVER_BY_LOOK || {})[LOOK_ID];
