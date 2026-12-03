@@ -8205,7 +8205,7 @@ window.SFP_LOOKS = [
     "url": "https://www.musinsa.com/products/4724721",
     "platform": "musinsa",
     "query": "레더리 더플 레더 숄더백 브라운",
-    "basisRole": "가방",
+    "saveBasis": "set", "basisRole": "가방",
     "basisPrice": 59500,
     "cons": "셔링 주름이 없고 더플 형태라 크로스로 메면 각이 살아 있음",
     "note": "가죽 셔링 백이 6만 원대라 부담되면 레더리의 더플 레더 숄더백 브라운(45,920원 · 정가 82,000원)이 대안입니다. 갈색 톤과 어깨에 거는 방식은 같고, 주름 대신 각이 잡힌 더플 형태라 니트·데님처럼 무난한 옷에는 오히려 덜 부산스럽습니다."
