@@ -7941,5 +7941,356 @@ window.SFP_LOOKS = [
     ],
     "model": "서아린",
     "modelId": "seo-arin"
+},
+{
+  "id": "iamsolo34-oksun-beach",
+  "num": 91,
+  "imgBase": "assets/looks/iamsolo34-oksun-beach",
+  "imgVer": "2026120301",
+  "image": "assets/looks/iamsolo34-oksun-beach.webp?v=2026120301",
+  "imageJpg": "assets/looks/iamsolo34-oksun-beach.jpg?v=2026120301",
+  "photo": {
+    "label": "SBS Plus·ENA 「나는 SOLO」 282회 방송 화면",
+    "kind": "broadcast",
+    "what": "282회, 양양 바닷가에서 마지막 데이트 선택을 하러 걸어가는 옥순",
+    "url": "https://programs.sbs.co.kr/plus/iamsolo/clip/69611/22000640708"
+  },
+  "imageAlt": "나는 SOLO 34기 옥순이 양양 바닷가에서 화이트 골지 반팔 티에 화이트 레이스 미니스커트, 허리에 묶은 라임 니트 가디건, 블랙 미니 숄더백, 베이지 슬링백 샌들을 신고 걸어가는 방송 화면",
+  "celeb": "옥순",
+  "group": "나는 SOLO 34기",
+  "type": "variety",
+  "show": "예능",
+  "mediaType": "예능·연애",
+  "program": "나는 SOLO 34기",
+  "line": "match",
+  "scene": "2026.12.02 SBS Plus·ENA 「나는 SOLO」 34기 282회 양양 바닷가 마지막 데이트 선택",
+  "category": "top",
+  "mood": [
+    "casual",
+    "lovely"
+  ],
+  "headline": "화이트 골지 반팔 티 + 화이트 레이스 미니스커트 + 허리에 묶은 라임 니트 가디건",
+  "item": {
+    "brand": "제너럴아이디어",
+    "brandEn": "GENERALIDEA",
+    "name": "레이스 셔링 미니 스커트 [WHITE] / GF2LSK516",
+    "sku": "6458503",
+    "price": 52000,
+    "salePrice": 34500,
+    "saleNote": "쿠폰적용가 34% · 2026-12-03 확인",
+    "material": "상세 혼용률은 판매 페이지 표기",
+    "colors": "화이트",
+    "sizes": "판매 페이지 표기 (구매처 확인)",
+    "maker": "제너럴아이디어 / 한국",
+    "season": "2026 SS·FW",
+    "fit": "허리에서 셔링이 잡히고 밑단에 레이스가 달린 미니 기장, A라인으로 살짝 퍼지는 실루엣",
+    "cons": "화이트 레이스는 오염에 약하고, 미니 기장이라 앉을 때 안감 노출을 확인해야 함",
+    "officialUrl": "https://www.musinsa.com/products/6458503"
+  },
+  "story": "12월 2일 밤 방송된 「나는 SOLO」 34기 282회. 양양 바닷가에서 솔로녀들이 마지막 데이트 상대를 고르는 장면입니다. 옥순은 영철을 선택하러 모래사장을 걸어갑니다. 위는 목선이 파인 화이트 골지 반팔 티, 아래는 레이스가 달린 화이트 미니스커트. 허리에는 라임빛 니트 가디건을 묶었고, 손에는 검정 미니 숄더백과 휴대폰. 발에는 베이지 슬링백 샌들입니다. 머리부터 발끝까지 흰색과 라임 두 색으로만 정리한 룩입니다.",
+  "point": "이 룩의 중심은 허리에 묶은 카디건입니다. 흰 상의와 흰 스커트만으로는 밝은 모래사장 위에서 몸의 윤곽이 사라집니다. 그 위에 연두빛 니트를 허리 높이에 묶으면 두 가지가 한 번에 해결됩니다. 허리선이 한 줄로 그어지고, 팔과 다리 사이에 색이 하나 끼어 들어가 사람이 모래에서 떠 보입니다. 가디건 소매를 앞으로 묶어 매듭을 만든 자리가 세로로 늘어지면서 스커트의 A라인 위에 한 겹 더 흐름을 만듭니다. 여기에 검정 미니백을 오른손에 들고 흰 목걸이를 하나 걸었습니다. 흰 룩에서 검정이 두 점, 라임이 한 면. 그 정도면 충분합니다.",
+  "verified": "SBS Plus·ENA 공식 클립(282회 「모두가 놀란 옥순의 반전 선택… 마지막 데이트 상대는?」, 2026.12.02 방송)에서 옥순이 양양 바닷가에서 마지막 데이트 선택을 하러 걸어가는 장면을 확인했습니다. 화면에 화이트 골지 반팔 티, 레이스 밑단의 화이트 미니스커트, 허리에 묶은 라임 니트 가디건, 검정 미니 숄더백, 베이지 슬링백 샌들이 보입니다. 방송 화면 하단 자막에는 '옥순 93년생'으로 표기됩니다. 방송에서 의상 브랜드는 확인되지 않아, 같은 실루엣과 색으로 실제 판매 중인 상품을 골라 구성했습니다. 상품명·품번·가격은 2026-12-03 무신사 판매 페이지에서 확인했으며, 일부는 쿠폰 적용가입니다.",
+  "sources": [
+    [
+      "SBS Plus 「나는 SOLO」 282회 클립 — 모두가 놀란 옥순의 반전 선택",
+      "https://programs.sbs.co.kr/plus/iamsolo/clip/69611/22000640708"
+    ],
+    [
+      "SBS 「나는 SOLO」 282회 다시보기",
+      "https://programs.sbs.co.kr/plus/iamsolo/vod/69610/22000640377"
+    ],
+    [
+      "제너럴아이디어 레이스 셔링 미니 스커트 [WHITE] GF2LSK516",
+      "https://www.musinsa.com/products/6458503"
+    ],
+    [
+      "베이직하우스 여성 골지 반팔티셔츠 화이트 LYTS3201",
+      "https://www.musinsa.com/products/3867679"
+    ],
+    [
+      "커버낫 우먼 우먼 레이어드 카라 니트 가디건 Light Lime",
+      "https://www.musinsa.com/products/4134522"
+    ],
+    [
+      "무센트 바엘 크로스 레더 패치 미니 숄더백",
+      "https://www.musinsa.com/products/6069975"
+    ],
+    [
+      "사뿐 베르트 스웨이드 슬링백 플랫슈즈 (3cm)",
+      "https://www.musinsa.com/products/7033741"
+    ],
+    [
+      "무신사 스탠다드 우먼 우먼즈 로우 프로파일 스니커즈 [아이보리] (대안)",
+      "https://www.musinsa.com/products/7146984"
+    ]
+  ],
+  "alt": {
+    "brand": "무신사 스탠다드 우먼",
+    "name": "우먼즈 로우 프로파일 스니커즈 [아이보리]",
+    "price": 44890,
+    "origPrice": 89900,
+    "url": "https://www.musinsa.com/products/7146984",
+    "platform": "musinsa",
+    "query": "무신사 스탠다드 우먼 로우 프로파일 스니커즈 아이보리",
+    "basisRole": "신발",
+    "basisPrice": 57900,
+    "cons": "슬링백의 얇은 스트랩과 낮은 굽이 없어 다리선이 달라 보이고, 모래 위에서는 오히려 편함",
+    "note": "바닷가 모래 위에서 굽 있는 슬링백이 부담되면 무신사 스탠다드 우먼의 우먼즈 로우 프로파일 스니커즈 아이보리(44,890원 · 정가 89,900원)가 대안입니다. 아이보리 톤과 낮은 실루엣은 같지만 발등이 막혀 있어 걷기에는 이쪽이 낫습니다. 슬링백보다 13,010원 저렴합니다."
+  },
+  "ootd": [
+    {
+      "role": "상의",
+      "brand": "베이직하우스",
+      "name": "여성 골지 반팔티셔츠 화이트 LYTS3201",
+      "sku": "3867679",
+      "price": 25900,
+      "salePrice": 9900,
+      "colors": "화이트",
+      "note": "목선이 파인 화이트 골지 반팔 티. 흰 룩의 바탕.",
+      "officialUrl": "https://www.musinsa.com/products/3867679",
+      "query": "베이직하우스 여성 골지 반팔티셔츠 화이트"
+    },
+    {
+      "role": "하의",
+      "brand": "제너럴아이디어",
+      "name": "레이스 셔링 미니 스커트 [WHITE] / GF2LSK516",
+      "sku": "6458503",
+      "price": 52000,
+      "salePrice": 34500,
+      "colors": "화이트",
+      "note": "셔링 허리와 레이스 밑단의 화이트 미니스커트. 이 룩의 중심.",
+      "officialUrl": "https://www.musinsa.com/products/6458503",
+      "query": "제너럴아이디어 레이스 셔링 미니 스커트 화이트"
+    },
+    {
+      "role": "아우터",
+      "brand": "커버낫 우먼",
+      "name": "우먼 레이어드 카라 니트 가디건 Light Lime",
+      "sku": "4134522",
+      "price": 159000,
+      "salePrice": 41340,
+      "colors": "라이트 라임",
+      "note": "허리에 묶는 라임 니트 가디건. 룩에서 유일한 색.",
+      "officialUrl": "https://www.musinsa.com/products/4134522",
+      "query": "커버낫 우먼 레이어드 카라 니트 가디건 라이트 라임"
+    },
+    {
+      "role": "가방",
+      "brand": "무센트",
+      "name": "바엘 크로스 레더 패치 미니 숄더백",
+      "sku": "6069975",
+      "price": 38290,
+      "salePrice": 38290,
+      "colors": "블랙",
+      "note": "손에 드는 검정 미니 숄더백. 흰 룩의 무게추.",
+      "officialUrl": "https://www.musinsa.com/products/6069975",
+      "query": "무센트 바엘 크로스 레더 패치 미니 숄더백"
+    },
+    {
+      "role": "신발",
+      "brand": "사뿐",
+      "name": "베르트 스웨이드 슬링백 플랫슈즈 (3cm)",
+      "sku": "7033741",
+      "price": 57900,
+      "salePrice": 57900,
+      "colors": "판매 페이지 표기",
+      "note": "베이지 슬링백 샌들에 가까운 낮은 굽의 플랫.",
+      "officialUrl": "https://www.musinsa.com/products/7033741",
+      "query": "사뿐 베르트 스웨이드 슬링백 플랫슈즈"
+    }
+  ],
+  "palette": [
+    "#f6f4ef",
+    "#c3d24a",
+    "#1b1b1d"
+  ],
+  "model": null
 }
+,
+{
+  "id": "bts-v-airport-knit",
+  "num": 92,
+  "imgBase": "assets/looks/bts-v-airport-knit",
+  "imgVer": "2026120301",
+  "image": "assets/looks/bts-v-airport-knit.webp?v=2026120301",
+  "imageJpg": "assets/looks/bts-v-airport-knit.jpg?v=2026120301",
+  "photo": {
+    "label": "전속 AI 모델 연출 컷 · 가상인물 포함",
+    "kind": "ai",
+    "what": "뷔 2026.12.02 인천공항 출국 착장을 실제 판매 상품으로 재현한 연출 컷",
+    "url": "https://www.newsen.com/news_view.php?uid=202612021023223510"
+  },
+  "imageAlt": "스타핏픽 전속 AI 모델 백시온이 그레이 라운드넥 니트에 레드 크루넥 티를 받쳐 입고 연청 와이드 데님, 화이트 스니커즈, 브라운 숄더백, 골드 오벌 선글라스를 하고 공항 게이트를 걷는 연출 컷",
+  "celeb": "뷔",
+  "group": "방탄소년단",
+  "type": "airport",
+  "show": "공항",
+  "mediaType": "공항·출국",
+  "program": "인천국제공항",
+  "line": "match",
+  "scene": "2026.12.02 오전 인천국제공항 제1여객터미널 출국 (BTS WORLD TOUR 〈ARIRANG〉 in BANGKOK)",
+  "category": "top",
+  "mood": [
+    "casual",
+    "chic"
+  ],
+  "headline": "그레이 라운드넥 니트 + 레드 크루넥 레이어드 + 연청 와이드 데님",
+  "item": {
+    "brand": "메르고",
+    "brandEn": "MERGO",
+    "name": "그레인 라운드넥 니트 [그레이]",
+    "sku": "4645836",
+    "price": 54000,
+    "salePrice": 48300,
+    "saleNote": "최저가 도전 11% · 2026-12-03 확인",
+    "material": "상세 혼용률은 판매 페이지 표기",
+    "colors": "그레이 · 오트밀 · 블랙",
+    "sizes": "판매 페이지 표기 (구매처 확인)",
+    "maker": "메르고 / 한국",
+    "season": "2026 FW",
+    "fit": "어깨가 자연스럽게 떨어지는 루즈한 라운드넥, 밑단 시보리로 허리에서 살짝 조여지는 실루엣",
+    "cons": "니트 한 장만으로는 겨울 공항에서 얇고, 연청 데님과 붙으면 밑단 시보리가 팬츠 위로 걸릴 수 있음",
+    "officialUrl": "https://www.musinsa.com/products/4645836"
+  },
+  "story": "12월 2일 오전 인천국제공항 제1여객터미널. 방탄소년단이 월드투어 「ARIRANG」 방콕 공연을 위해 출국했습니다. 뷔는 니트 한 장에 청바지, 그게 전부인 옷차림으로 게이트로 걸었습니다. 회색 니트의 목선 아래로 빨간 크루넥 티의 목부분이 한 줄 보이고, 아래는 밝은 연청 와이드 데님. 얼굴에는 골드 테의 오벌 선글라스, 어깨에는 갈색 가죽백 스트랩이 비스듬히 걸렸습니다.",
+  "point": "이 룩의 계산은 목선 한 줄에 있습니다. 회색 니트는 어깨가 떨어지고 목선이 넓게 파인 라운드넥이라 그대로 입으면 목 주변이 비어 보입니다. 그 자리에 빨간 크루넥 티의 목부분을 한 겹 올려놓으면 회색과 피부 사이에 색이 하나 끼어 들어갑니다. 겨울 공항룩에서 색을 넣는 가장 싼 방법이 이 안쪽 한 겹입니다. 니트는 밑단 시보리에서 한 번 조여지고, 그 아래로 연청이 넓게 떨어집니다. 위는 조이고 아래는 푸는 실루엣이라 다리가 길어 보이는 대신 상체가 편해 보입니다. 여기에 골드 테 오벌 선글라스가 유일한 금속이고, 갈색 가죽백이 니트의 회색과 데님의 연청 사이에서 온도를 맞춥니다.",
+  "verified": "뉴스엔(2026.12.02 10:23) · OSEN · 디스패치(2026.12.02) 보도에서 뷔가 12월 2일 오전 인천국제공항 제1여객터미널을 통해 태국 방콕으로 출국했고(BTS WORLD TOUR 〈ARIRANG〉 in BANGKOK), 청바지에 니트를 입은 차림이었다는 점을 확인했습니다. 디스패치가 공개한 출국 영상 화면에서는 회색 니트 목선 아래로 빨간 크루넥 티가 한 줄 보이고, 골드 테의 오벌 선글라스와 어깨에 걸친 갈색 가방 스트랩이 확인됩니다. 방송·보도에서 의상 브랜드는 확인되지 않았고, 착장 사진은 언론사 보도사진이라 무단 전재할 수 없어 이 페이지의 사진은 전속 AI 모델이 같은 착장을 실제 판매 상품으로 재현한 연출 컷입니다. 사진 속 인물은 뷔가 아닙니다. 신발과 가방의 브랜드는 확인되지 않아 같은 톤의 제품으로 구성했습니다. 상품명·품번·가격은 2026-12-03 무신사 판매 페이지에서 확인했습니다.",
+  "sources": [
+    [
+      "뉴스엔 — BTS 뷔 '청바지에 니트 하나만 입어도 멋짐 완성' (2026.12.02)",
+      "https://www.newsen.com/news_view.php?uid=202612021023223510"
+    ],
+    [
+      "OSEN — [사진] BTS 뷔, 연청에 스웨터면 충분 (2026.12.02)",
+      "https://www.etnews.com/20261202000143"
+    ],
+    [
+      "디스패치 — BTS 인천국제공항 출국 영상 (2026.12.02)",
+      "https://www.dispatch.co.kr/2351608"
+    ],
+    [
+      "메르고 그레인 라운드넥 니트 [그레이]",
+      "https://www.musinsa.com/products/4645836"
+    ],
+    [
+      "무신사 스탠다드 릴렉스 핏 크루 넥 티셔츠 (브릭 레드 컬러)",
+      "https://www.musinsa.com/products/996187"
+    ],
+    [
+      "파르티멘토 와이드 스트레이트 데님 팬츠 라이트 블루",
+      "https://www.musinsa.com/products/2138583"
+    ],
+    [
+      "투디터 DOR 오벌 메탈 선글라스 C4 브라운",
+      "https://www.musinsa.com/products/6686673"
+    ],
+    [
+      "이프 레더 셔링 숄더 앤 크로스 백 브라운",
+      "https://www.musinsa.com/products/6311247"
+    ],
+    [
+      "무신사 스탠다드 독일군 스니커즈 [올 화이트]",
+      "https://www.musinsa.com/products/1652109"
+    ],
+    [
+      "레더리 더플 레더 숄더백 [BROWN] (대안)",
+      "https://www.musinsa.com/products/4724721"
+    ]
+  ],
+  "alt": {
+    "brand": "레더리",
+    "name": "더플 레더 숄더백 [BROWN]",
+    "price": 45920,
+    "origPrice": 82000,
+    "url": "https://www.musinsa.com/products/4724721",
+    "platform": "musinsa",
+    "query": "레더리 더플 레더 숄더백 브라운",
+    "basisRole": "가방",
+    "basisPrice": 59500,
+    "cons": "셔링 주름이 없고 더플 형태라 크로스로 메면 각이 살아 있음",
+    "note": "가죽 셔링 백이 6만 원대라 부담되면 레더리의 더플 레더 숄더백 브라운(45,920원 · 정가 82,000원)이 대안입니다. 갈색 톤과 어깨에 거는 방식은 같고, 주름 대신 각이 잡힌 더플 형태라 니트·데님처럼 무난한 옷에는 오히려 덜 부산스럽습니다."
+  },
+  "ootd": [
+    {
+      "role": "니트",
+      "brand": "메르고",
+      "name": "그레인 라운드넥 니트 [그레이]",
+      "sku": "4645836",
+      "price": 54000,
+      "salePrice": 48300,
+      "colors": "그레이",
+      "note": "루즈한 그레이 라운드넥 니트. 이 룩의 중심.",
+      "officialUrl": "https://www.musinsa.com/products/4645836",
+      "query": "메르고 그레인 라운드넥 니트 그레이"
+    },
+    {
+      "role": "이너",
+      "brand": "무신사 스탠다드",
+      "name": "릴렉스 핏 크루 넥 티셔츠 (브릭 레드)",
+      "sku": "996187",
+      "price": 15900,
+      "salePrice": 15900,
+      "colors": "브릭 레드",
+      "note": "니트 목선 아래로 한 줄 보이는 레드 크루넥. 컬러 옵션 중 브릭 레드.",
+      "officialUrl": "https://www.musinsa.com/products/996187",
+      "query": "무신사 스탠다드 릴렉스 핏 크루 넥 티셔츠 브릭 레드"
+    },
+    {
+      "role": "하의",
+      "brand": "파르티멘토",
+      "name": "와이드 스트레이트 데님 팬츠 라이트 블루",
+      "sku": "2138583",
+      "price": 68200,
+      "salePrice": 40900,
+      "colors": "라이트 블루",
+      "note": "밝은 연청 와이드 데님. 회색 니트 아래에서 다리를 길게 연다.",
+      "officialUrl": "https://www.musinsa.com/products/2138583",
+      "query": "파르티멘토 와이드 스트레이트 데님 팬츠 라이트 블루"
+    },
+    {
+      "role": "액세서리",
+      "brand": "투디터",
+      "name": "DOR 오벌 메탈 선글라스 C4 브라운",
+      "sku": "6686673",
+      "price": 39900,
+      "salePrice": 39900,
+      "colors": "브라운",
+      "note": "골드 테 오벌 선글라스. 룩에서 유일한 금속.",
+      "officialUrl": "https://www.musinsa.com/products/6686673",
+      "query": "투디터 DOR 오벌 메탈 선글라스 브라운"
+    },
+    {
+      "role": "가방",
+      "brand": "이프",
+      "name": "레더 셔링 숄더 앤 크로스 백 브라운",
+      "sku": "6311247",
+      "price": 59500,
+      "salePrice": 59500,
+      "colors": "브라운",
+      "note": "어깨에 비스듬히 거는 갈색 가죽백.",
+      "officialUrl": "https://www.musinsa.com/products/6311247",
+      "query": "이프 레더 셔링 숄더 앤 크로스 백 브라운"
+    },
+    {
+      "role": "신발",
+      "brand": "무신사 스탠다드",
+      "name": "독일군 스니커즈 [올 화이트]",
+      "sku": "1652109",
+      "price": 79900,
+      "salePrice": 39900,
+      "colors": "올 화이트",
+      "note": "밝은 연청 아래 받치는 화이트 스니커즈. (보도 사진에 신발이 잡히지 않아 같은 톤으로 구성)",
+      "officialUrl": "https://www.musinsa.com/products/1652109",
+      "query": "무신사 스탠다드 독일군 스니커즈 올 화이트"
+    }
+  ],
+  "palette": [
+    "#8b8b8a",
+    "#b9c6d6",
+    "#8d3b39"
+  ],
+  "model": "백시온",
+  "modelId": "baek-sion"
+}
+
 ];
