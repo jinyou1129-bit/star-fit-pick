@@ -8354,8 +8354,8 @@ window.SFP_LOOKS = [
       "https://www.musinsa.com/products/4220385"
     ],
     [
-      "무신사 스탠다드 쿨탠다드 베이식 크루 넥 반팔 티셔츠 [세이지]",
-      "https://www.musinsa.com/products/3153758"
+      "무신사 스탠다드 쿨탠다드 릴렉스 핏 크루 넥 반팔 티셔츠 [더스티 민트]",
+      "https://www.musinsa.com/products/2411273"
     ],
     [
       "커스텀어클락 원턱 와이드 슬랙스 블랙 COOSPT257BLACK",
@@ -8399,14 +8399,14 @@ window.SFP_LOOKS = [
     {
       "role": "이너",
       "brand": "무신사 스탠다드",
-      "name": "쿨탠다드 베이식 크루 넥 반팔 티셔츠 [세이지]",
-      "sku": "3153758",
+      "name": "쿨탠다드 릴렉스 핏 크루 넥 반팔 티셔츠 [더스티 민트]",
+      "sku": "2411273",
       "price": 17900,
-      "salePrice": 17900,
-      "colors": "세이지",
+      "salePrice": 19900,
+      "colors": "더스티 민트",
       "note": "셔츠 깃·소매 사이로 비치는 민트빛 안감을 대신하는 이너.",
-      "officialUrl": "https://www.musinsa.com/products/3153758",
-      "query": "무신사 스탠다드 쿨탠다드 베이식 크루 넥 반팔 티셔츠 세이지"
+      "officialUrl": "https://www.musinsa.com/products/2411273",
+      "query": "무신사 스탠다드 쿨탠다드 릴렉스 핏 크루 넥 반팔 티셔츠 더스티 민트"
     },
     {
       "role": "하의",
