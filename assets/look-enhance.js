@@ -419,7 +419,7 @@
   function loadNearby() {
     if (window.SFP_NEARBY) { renderNearby(); return; }
     var s = document.createElement("script");
-    s.src = "data/nearby.js?v=2026112923";
+    s.src = "data/nearby.js?v=2026120501";
     s.async = true;
     s.onload = renderNearby;
     document.head.appendChild(s);
