@@ -3,7 +3,7 @@
   <channel>
     <title>스타핏픽 — 화제 착장 전속 AI 모델 룩북과 브랜드·가격 좌표</title>
     <link>https://starfitpick.netlify.app/</link>
-    <description>드라마·예능·공항에서 화제가 된 착장을 스타핏픽 전속 AI 모델 6인이 착용한 연출 컷으로 소개하고, 원본 착장 출처·브랜드·제품명·정가·구매 좌표와 가성비 대안템을 비교합니다. 착장 포스팅 94편, 패션 가이드 20편, 검증 착장 84건, 착장 이상형 월드컵.</description>
+    <description>드라마·예능·공항에서 화제가 된 착장을 스타핏픽 전속 AI 모델 6인이 착용한 연출 컷으로 소개하고, 원본 착장 출처·브랜드·제품명·정가·구매 좌표와 가성비 대안템을 비교합니다. 착장 포스팅 96편, 패션 가이드 20편, 검증 착장 84건, 착장 이상형 월드컵.</description>
     <language>ko</language>
     <copyright>© 2026 스타핏픽</copyright>
     <lastBuildDate>Fri, 04 Dec 2026 10:30:00 +0900</lastBuildDate>
@@ -16,6 +16,22 @@
       <title>스타핏픽</title>
       <link>https://starfitpick.netlify.app/</link>
     </image>
+    <item>
+      <title>영재 · 12만 4,490원 네이비 코트 공항룩</title>
+      <link>https://starfitpick.netlify.app/look-tws-youngjae-airport-navy.html</link>
+      <guid isPermaLink="true">https://starfitpick.netlify.app/look-tws-youngjae-airport-navy.html</guid>
+      <description>투어스 영재가 12월 4일 김포공항에서 입은 네이비 발마칸 트렌치 코트에 그레이 브이넥 니트, 블루 스트라이프 셔츠, 화이트 와이드 팬츠, 블랙 더비와 메신저 백 룩. 6개 총액 346,870원.</description>
+      <category>착장 포스팅</category>
+      <pubDate>Sat, 05 Dec 2026 10:30:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>정숙 · 10만 4,300원 시어 원피스 룩</title>
+      <link>https://starfitpick.netlify.app/look-iamsolo34-jungsook-black.html</link>
+      <guid isPermaLink="true">https://starfitpick.netlify.app/look-iamsolo34-jungsook-black.html</guid>
+      <description>나는 SOLO 34기 정숙이 282회 양양 바닷가 마지막 데이트 선택에서 입은 점무늬 시어 퍼프 슬리브 블랙 미디 원피스와 리본 타이 룩. 코트·타이츠·부츠 포함 4개 총액 357,300원.</description>
+      <category>착장 포스팅</category>
+      <pubDate>Sat, 05 Dec 2026 10:30:00 +0900</pubDate>
+    </item>
     <item>
       <title>허윤진 · 11만 3,830원 퍼 무스탕 공항룩</title>
       <link>https://starfitpick.netlify.app/look-heoyunjin-airport-fur.html</link>

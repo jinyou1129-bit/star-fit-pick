@@ -8620,6 +8620,335 @@ window.SFP_LOOKS = [
   ],
   "model": "서아린",
   "modelId": "seo-arin"
+},
+
+
+{
+  "id": "iamsolo34-jungsook-black",
+  "num": 95,
+  "imgBase": "assets/looks/iamsolo34-jungsook-black",
+  "imgVer": "2026120501",
+  "image": "assets/looks/iamsolo34-jungsook-black.webp?v=2026120501",
+  "imageJpg": "assets/looks/iamsolo34-jungsook-black.jpg?v=2026120501",
+  "photo": {
+    "label": "SBS Plus·ENA 「나는 SOLO」 282회 방송 화면",
+    "kind": "broadcast",
+    "what": "282회, 양양 바닷가 마지막 데이트 선택에서 광수에게 걸어가는 정숙",
+    "url": "https://programs.sbs.co.kr/plus/iamsolo/clip/69611/22000640708"
+  },
+  "imageAlt": "나는 SOLO 34기 정숙이 양양 바닷가에서 점무늬 시어 퍼프 소매가 달린 검정 미디 원피스를 입고 걸어가는 방송 화면",
+  "celeb": "정숙",
+  "group": "나는 SOLO 34기",
+  "type": "variety",
+  "show": "예능",
+  "mediaType": "예능·연애",
+  "program": "나는 SOLO 34기",
+  "line": "match",
+  "scene": "2026.12.02 SBS Plus·ENA 「나는 SOLO」 34기 282회 양양 바닷가 마지막 데이트 선택",
+  "category": "dress",
+  "mood": [
+    "chic",
+    "minimal"
+  ],
+  "headline": "블랙 시어 퍼프 슬리브 원피스 + 리본 타이",
+  "item": {
+    "brand": "어몽",
+    "brandEn": "AMONG",
+    "name": "A SHEER PUFF SLEEVE DRESS_BLACK",
+    "sku": "5055126",
+    "price": 149000,
+    "salePrice": 104300,
+    "saleNote": "30% 할인 · 2026-12-05 확인",
+    "material": "상세 혼용률은 판매 페이지 표기",
+    "colors": "블랙",
+    "sizes": "판매 페이지 표기 (구매처 확인)",
+    "maker": "어몽 / 한국",
+    "season": "2026",
+    "fit": "목선에 리본을 맺는 셔츠형 상단, 점무늬가 비치는 짧은 퍼프 소매, 종아리 중간까지 떨어지는 미디 기장",
+    "cons": "시어 소재라 속이 비치고, 얇아서 12월에는 타이츠와 아우터가 사실상 필수",
+    "officialUrl": "https://www.musinsa.com/products/5055126"
+  },
+  "story": "12월 2일 밤 방송된 「나는 SOLO」 34기 282회, 마지막 데이트 선택은 강원 양양의 바닷가에서 열렸습니다. 솔로녀들이 차례로 남자들 앞으로 걸어가는 장면이었고, 카메라는 한 사람이 결심하고 걸어 나오는 순간을 길게 잡았습니다. 앞선 장면에서 광수와 감정이 식은 대화를 나눴던 정숙이었고, 그 표정은 편하지 않았습니다. 그래도 옷은 끝까지 단정했습니다.",
+  "point": "정숙의 착장은 검정 한 벌입니다. 미디 길이의 원피스, 깃에 맺은 리본 타이, 점무늬가 비치는 짧은 시어 소매. 액세서리는 은색 목걸이와 오른쪽 손목의 은색 시계뿐이었습니다. 검정을 한 색으로 크게 쓰면 얼굴과 목이 무거워 보이기 쉬운데, 이 원피스는 두 곳에서 숨을 틔웁니다. 소매가 비쳐 팔의 윤곽이 남고, 리본 타이가 목선에서 아래로 한 줄을 그어 얼굴과 몸통을 분리합니다. 미디 기장은 종아리에서 끊겨 바닷가의 회색 배경과 검정이 부딪히지 않았습니다. 화면에서 색은 검정과 회색, 두 가지뿐이었고, 은색 목걸이와 시계가 그 사이에 작은 빛을 놓았습니다.",
+  "verified": "SBS Plus·ENA 공식 클립(282회 「모두가 놀란 옥순의 반전 선택… 마지막 데이트 상대는?」, 2026.12.02 방송)에서 정숙이 양양 바닷가 마지막 데이트 선택에서 걸어가는 장면을 확인했습니다. 화면에 검정 미디 원피스, 깃의 리본 타이, 점무늬가 비치는 짧은 퍼프 소매, 은색 목걸이와 손목시계가 보입니다. 발끝은 프레임 밖이라 신발은 확인하지 못했고, 방송에서 의상 브랜드도 공개되지 않았습니다. 그래서 원피스는 같은 실루엣·같은 소재감의 실제 판매 제품으로 골랐고, 12월에 입을 때 필요한 코트·타이츠·부츠는 같은 톤으로 골라 제안으로 넣었습니다(화면에 잡힌 착용 아이템이 아닙니다). 상품명·품번·가격은 2026-12-05 무신사 판매 페이지에서 확인했으며, 일부는 할인·쿠폰 적용가입니다.",
+  "sources": [
+    [
+      "SBS Plus 「나는 SOLO」 282회 클립 — 모두가 놀란 옥순의 반전 선택… 마지막 데이트 상대는? (2026.12.02)",
+      "https://programs.sbs.co.kr/plus/iamsolo/clip/69611/22000640708"
+    ],
+    [
+      "SBS 「나는 SOLO」 282회 다시보기",
+      "https://programs.sbs.co.kr/plus/iamsolo/vod/69610/22000640377"
+    ],
+    [
+      "어몽 A SHEER PUFF SLEEVE DRESS_BLACK",
+      "https://www.musinsa.com/products/5055126"
+    ],
+    [
+      "커스텀어클락 울 블렌드 핸드 메이드 더블 코트 블랙 (대안 아우터)",
+      "https://www.musinsa.com/products/4461075"
+    ],
+    [
+      "솔트앤초콜릿 라운드 토 가보시 스판 앵클부츠",
+      "https://www.musinsa.com/products/2927950"
+    ],
+    [
+      "파르티멘토 우먼 플로럴 플리티드 쉬어 미디 드레스_블랙 (대안)",
+      "https://www.musinsa.com/products/6609850"
+    ]
+  ],
+  "alt": {
+    "brand": "파르티멘토 우먼",
+    "name": "플로럴 플리티드 쉬어 미디 드레스_블랙",
+    "price": 51300,
+    "origPrice": 57000,
+    "url": "https://www.musinsa.com/products/6609850",
+    "platform": "musinsa",
+    "query": "파르티멘토 플로럴 플리티드 쉬어 미디 드레스 블랙",
+    "basisRole": "원피스",
+    "basisPrice": 104300,
+    "saveBasis": "single",
+    "cons": "플로럴 패턴이 들어가 점무늬보다 화려하고, 소매가 없어 12월에는 아우터가 더 필요함",
+    "note": "시어 미디 드레스가 10만 원을 넘으면 파르티멘토 우먼의 플로럴 플리티드 쉬어 미디 드레스_블랙(51,300원 · 정가 57,000원)이 대안입니다. 같은 검정 시어 미디 기장이라 타이츠와 앵클부츠 조합은 그대로 살고, 점무늬 대신 작은 플로럴 패턴이 들어갑니다. 어몽보다 53,000원 저렴합니다."
+  },
+  "ootd": [
+    {
+      "role": "원피스",
+      "brand": "어몽",
+      "name": "A SHEER PUFF SLEEVE DRESS_BLACK",
+      "sku": "5055126",
+      "price": 149000,
+      "salePrice": 104300,
+      "colors": "블랙",
+      "note": "점무늬 시어 소재에 짧은 퍼프 소매. 이 룩의 중심.",
+      "officialUrl": "https://www.musinsa.com/products/5055126",
+      "query": "어몽 시어 퍼프 슬리브 원피스"
+    },
+    {
+      "role": "아우터",
+      "brand": "커스텀어클락",
+      "name": "울 블렌드 핸드 메이드 더블 코트 블랙 COOSCT025BLACK",
+      "sku": "4461075",
+      "price": 248000,
+      "salePrice": 148800,
+      "colors": "블랙",
+      "note": "무릎 아래로 떨어지는 더블 버튼 블랙 코트. 12월 외출용 한 겹.",
+      "officialUrl": "https://www.musinsa.com/products/4461075",
+      "query": "커스텀어클락 울 블렌드 핸드메이드 더블 코트 블랙"
+    },
+    {
+      "role": "타이츠",
+      "brand": "에이원",
+      "name": "[2PACK] 여성 기모 타이즈 무발 유발",
+      "sku": "4452088",
+      "price": 35800,
+      "salePrice": 20900,
+      "colors": "블랙",
+      "note": "기모 안감 블랙 타이츠 2장. 시어 원피스 아래를 막아 줌.",
+      "officialUrl": "https://www.musinsa.com/products/4452088",
+      "query": "여성 기모 타이즈 2팩"
+    },
+    {
+      "role": "신발",
+      "brand": "솔트앤초콜릿",
+      "name": "라운드 토 가보시 스판 앵클부츠 412246021 (6.5cm/1color)",
+      "sku": "2927950",
+      "price": 119000,
+      "salePrice": 83300,
+      "colors": "블랙",
+      "note": "6.5cm 굽의 블랙 앵클부츠. 미디 기장 아래를 받쳐 줌.",
+      "officialUrl": "https://www.musinsa.com/products/2927950",
+      "query": "솔트앤초콜릿 라운드 토 앵클부츠"
+    }
+  ],
+  "palette": [
+    "#111114",
+    "#8d9297",
+    "#e8e6e1"
+  ],
+  "model": null
+},
+{
+  "id": "tws-youngjae-airport-navy",
+  "num": 96,
+  "imgBase": "assets/looks/tws-youngjae-airport-navy",
+  "imgVer": "2026120501",
+  "image": "assets/looks/tws-youngjae-airport-navy.webp?v=2026120501",
+  "imageJpg": "assets/looks/tws-youngjae-airport-navy.jpg?v=2026120501",
+  "photo": {
+    "label": "전속 AI 모델 연출 컷 (투어스 영재 2026.12.04 공항 착장 재현)",
+    "kind": "ai",
+    "what": "12월 4일 김포비즈니스항공센터, 2026 AAA 참석차 가오슝으로 출국하는 투어스 영재의 착장을 옮긴 연출 컷",
+    "url": "https://www.dispatch.co.kr/2351784"
+  },
+  "imageAlt": "네이비 발마칸 트렌치 코트 안에 그레이 브이넥 니트와 블루 스트라이프 셔츠를 받쳐 입고 화이트 와이드 팬츠, 검정 더비, 검정 메신저 백을 든 남성이 공항 터미널을 걷는 연출 컷",
+  "celeb": "영재",
+  "group": "투어스",
+  "type": "airport",
+  "show": "공항",
+  "mediaType": "K-POP·공항",
+  "program": "투어스 공항패션",
+  "line": "match",
+  "scene": "2026.12.04 오전 서울김포비즈니스항공센터(SGBAC) · 2026 Asia Artist Awards(가오슝) 출국",
+  "category": "outer",
+  "mood": [
+    "classic",
+    "minimal"
+  ],
+  "headline": "네이비 발마칸 트렌치 코트 + 그레이 브이넥 니트 + 화이트 와이드 팬츠",
+  "item": {
+    "brand": "무신사 스탠다드",
+    "brandEn": "MUSINSA STANDARD",
+    "name": "오버사이즈 발마칸 트렌치 코트 [네이비]",
+    "sku": "4594019",
+    "price": 139900,
+    "salePrice": 124490,
+    "saleNote": "11% 할인 · 2026-12-05 확인",
+    "material": "상세 혼용률은 판매 페이지 표기",
+    "colors": "네이비",
+    "sizes": "판매 페이지 표기 (구매처 확인)",
+    "maker": "무신사 스탠다드 / 한국",
+    "season": "2026 FW",
+    "fit": "어깨선이 떨어지는 오버사이즈, 넓은 칼라와 어깨 견장, 무릎 아래로 떨어지는 기장",
+    "cons": "면 트렌치라 한겨울에는 안에 니트를 겹쳐야 하고, 오버사이즈라 정사이즈를 고르면 품이 큼",
+    "officialUrl": "https://www.musinsa.com/products/4594019"
+  },
+  "story": "12월 4일 오전, 투어스가 2026 아시아 아티스트 어워즈 일정으로 서울김포비즈니스항공센터를 통해 대만 가오슝으로 출국했습니다. 다섯 명이 나란히 서 있는 사진에서 영재는 네이비 코트를 입고 있었습니다. 공항에서 코트는 흔한 선택이지만, 이날 코트 안쪽은 셔츠와 니트가 두 겹으로 겹쳐 있었습니다. 셔츠 깃이 니트 브이 위로 나오고, 그 니트가 다시 코트 칼라 안에 들어간 구성입니다.",
+  "point": "위에서부터 색이 한 단계씩 밝아지는 구성입니다. 가장 바깥이 어두운 네이비, 그 안이 중간 회색, 가장 안쪽이 흰 바탕에 파란 줄무늬입니다. 세 겹이 모두 목에서 만나기 때문에 얼굴 주위에 선이 세 개 생기고, 그래서 겨울 코트를 입어도 목이 답답해 보이지 않습니다. 아래는 색을 뒤집었습니다. 상체가 어두우면 하체는 흰색으로 열어 두고, 발에는 검정 더비를 신어 무게를 다시 잡았습니다. 가방은 검정 메신저 백으로 어깨에서 반대쪽 허리로 스트랩이 대각선을 긋습니다. 코트를 열고 걸을 때 이 대각선이 실루엣을 한 번 잘라 줍니다.",
+  "verified": "디스패치 현장포토(2026.12.04 오전 8시 42분, 「영재, 여심 올킬러」)와 뉴스엔 포토엔HD(2026.12.04, 김포국제공항)에서 투어스가 12월 4일 오전 서울김포비즈니스항공센터를 통해 2026 Asia Artist Awards 참석차 대만 가오슝으로 출국하는 장면을 확인했습니다. 영재는 네이비 코트, 그레이 니트, 파란 줄무늬 셔츠, 아이보리빛 화이트 팬츠, 검정 신발, 검정 숄더백 스트랩을 착용한 모습이 보입니다. 보도사진은 무단 전재할 수 없어 이 페이지에는 전속 AI 모델(차우진)이 같은 구성으로 재현한 연출 컷을 실었고, 사진 속 인물은 실제 인물이 아닙니다. 방송·보도에서 의상 브랜드는 공개되지 않아 같은 색과 실루엣의 실제 판매 제품으로 구성했습니다. 상품명·품번·가격은 2026-12-05 무신사 판매 페이지에서 확인했으며, 일부는 할인·쿠폰 적용가입니다.",
+  "sources": [
+    [
+      "디스패치 현장포토 — 투어스 영재, 김포공항 출국 (2026.12.04)",
+      "https://www.dispatch.co.kr/2351784"
+    ],
+    [
+      "뉴스엔 포토엔HD — 투어스, 각자 개성 살린 데님팬츠룩 (2026.12.04)",
+      "https://www.newsen.com/news_view.php?uid=202612042106253510"
+    ],
+    [
+      "무신사 스탠다드 오버사이즈 발마칸 트렌치 코트 [네이비]",
+      "https://www.musinsa.com/products/4594019"
+    ],
+    [
+      "에잇세컨즈 라이트 웨이트 브이넥 니트 그레이",
+      "https://www.musinsa.com/products/6281785"
+    ],
+    [
+      "무신사 스탠다드 스트라이프 릴렉스 핏 옥스포드 셔츠 [블루/스트라이프]",
+      "https://www.musinsa.com/products/3712750"
+    ],
+    [
+      "엔피스튜디오 사이드 턱 스냅 와이드 코튼 팬츠 화이트",
+      "https://www.musinsa.com/products/5712674"
+    ],
+    [
+      "슈펜 남성 클래식 캐주얼 U팁 더비 HPMR7GA302",
+      "https://www.musinsa.com/products/5977416"
+    ],
+    [
+      "무신사 스탠다드 신세틱 레더 솔리드 메신저 백 [블랙]",
+      "https://www.musinsa.com/products/4580288"
+    ],
+    [
+      "플레이스스튜디오맨 클래식 카라 비조 하프 코트 (대안)",
+      "https://www.musinsa.com/products/7587807"
+    ]
+  ],
+  "alt": {
+    "brand": "플레이스스튜디오맨",
+    "name": "클래식 카라 비조 스트랩 플랩 포켓 오버핏 싱글 하프 코트 자켓 _2COLOR",
+    "price": 67900,
+    "origPrice": 85000,
+    "url": "https://www.musinsa.com/products/7587807",
+    "platform": "musinsa",
+    "query": "플레이스스튜디오맨 클래식 카라 비조 하프 코트",
+    "basisRole": "아우터",
+    "basisPrice": 124490,
+    "saveBasis": "single",
+    "cons": "기장이 짧아 무릎 아래로 떨어지지 않고, 안감이 없어 한겨울에는 니트를 더 두껍게 입어야 함",
+    "note": "발마칸 코트가 12만 원을 넘으면 플레이스스튜디오맨의 클래식 카라 비조 스트랩 플랩 포켓 오버핏 싱글 하프 코트 자켓(67,900원 · 정가 85,000원)이 대안입니다. 같은 네이비 계열이라 그레이 니트와 화이트 팬츠 조합은 그대로 살고, 기장만 무릎 위로 올라갑니다. 무신사 스탠다드 코트보다 56,590원 저렴합니다."
+  },
+  "ootd": [
+    {
+      "role": "아우터",
+      "brand": "무신사 스탠다드",
+      "name": "오버사이즈 발마칸 트렌치 코트 [네이비]",
+      "sku": "4594019",
+      "price": 139900,
+      "salePrice": 124490,
+      "colors": "네이비",
+      "note": "넓은 칼라와 어깨 견장이 있는 긴 네이비 코트. 이 룩의 중심.",
+      "officialUrl": "https://www.musinsa.com/products/4594019",
+      "query": "무신사 스탠다드 오버사이즈 발마칸 트렌치 코트 네이비"
+    },
+    {
+      "role": "니트",
+      "brand": "에잇세컨즈",
+      "name": "라이트 웨이트 브이넥 니트 그레이",
+      "sku": "6281785",
+      "price": 49900,
+      "salePrice": 29900,
+      "colors": "그레이",
+      "note": "얇은 그레이 브이넥. 셔츠 위에 한 겹.",
+      "officialUrl": "https://www.musinsa.com/products/6281785",
+      "query": "에잇세컨즈 라이트 웨이트 브이넥 니트 그레이"
+    },
+    {
+      "role": "셔츠",
+      "brand": "무신사 스탠다드",
+      "name": "스트라이프 릴렉스 핏 옥스포드 셔츠 [블루/스트라이프]",
+      "sku": "3712750",
+      "price": 39900,
+      "salePrice": 35890,
+      "colors": "블루/스트라이프",
+      "note": "파란 줄무늬 옥스포드. 니트 브이 안으로 깃만 나옴.",
+      "officialUrl": "https://www.musinsa.com/products/3712750",
+      "query": "무신사 스탠다드 스트라이프 옥스포드 셔츠 블루"
+    },
+    {
+      "role": "팬츠",
+      "brand": "엔피스튜디오",
+      "name": "사이드 턱 스냅 와이드 코튼 팬츠 화이트",
+      "sku": "5712674",
+      "price": 65000,
+      "salePrice": 39800,
+      "colors": "화이트",
+      "note": "허리 옆 턱으로 볼륨을 준 화이트 와이드 팬츠.",
+      "officialUrl": "https://www.musinsa.com/products/5712674",
+      "query": "엔피스튜디오 와이드 코튼 팬츠 화이트"
+    },
+    {
+      "role": "신발",
+      "brand": "슈펜",
+      "name": "남성 클래식 캐주얼 U팁 더비 HPMR7GA302",
+      "sku": "5977416",
+      "price": 59900,
+      "salePrice": 56900,
+      "colors": "블랙",
+      "note": "검정 U팁 더비. 흰 바지 밑단 아래에서 무게를 잡아 줌.",
+      "officialUrl": "https://www.musinsa.com/products/5977416",
+      "query": "슈펜 남성 클래식 더비 슈즈 블랙"
+    },
+    {
+      "role": "가방",
+      "brand": "무신사 스탠다드",
+      "name": "신세틱 레더 솔리드 메신저 백 [블랙]",
+      "sku": "4580288",
+      "price": 99900,
+      "salePrice": 59890,
+      "colors": "블랙",
+      "note": "어깨에 거는 검정 메신저 백. 코트 위로 스트랩이 대각선을 만듦.",
+      "officialUrl": "https://www.musinsa.com/products/4580288",
+      "query": "무신사 스탠다드 신세틱 레더 메신저 백 블랙"
+    }
+  ],
+  "palette": [
+    "#1b2440",
+    "#9aa0a6",
+    "#efece5"
+  ],
+  "model": "차우진",
+  "modelId": "cha-ujin"
 }
 
 ];
